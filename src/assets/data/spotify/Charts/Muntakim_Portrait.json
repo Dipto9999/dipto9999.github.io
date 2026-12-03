@@ -187,12 +187,12 @@
         }
       ],
       "data": {
-        "name": "data-83f4ea4e6aa7e02d4e77cc41e74fef6a"
+        "name": "data-fdc4a808fc944b50b3ec906b94234630"
       }
     },
     {
       "data": {
-        "name": "data-020fc9c9edb7d7b707d6b79963b58e5f"
+        "name": "data-9b6ef6d2b857306948c60088475b75ba"
       },
       "mark": {
         "type": "arc",
@@ -272,7 +272,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-83f4ea4e6aa7e02d4e77cc41e74fef6a": [
+    "data-fdc4a808fc944b50b3ec906b94234630": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -291,64 +291,64 @@
         "time_period": "2019",
         "tracks_added": 710,
         "cumulative_tracks": 1603,
-        "cumulative_artists": 278,
+        "cumulative_artists": 280,
         "year": "2019"
       },
       {
         "time_period": "2020",
         "tracks_added": 229,
         "cumulative_tracks": 1832,
-        "cumulative_artists": 379,
+        "cumulative_artists": 381,
         "year": "2020"
       },
       {
         "time_period": "2021",
         "tracks_added": 359,
         "cumulative_tracks": 2191,
-        "cumulative_artists": 428,
+        "cumulative_artists": 430,
         "year": "2021"
       },
       {
         "time_period": "2022",
         "tracks_added": 567,
         "cumulative_tracks": 2758,
-        "cumulative_artists": 552,
+        "cumulative_artists": 554,
         "year": "2022"
       },
       {
         "time_period": "2023",
         "tracks_added": 457,
         "cumulative_tracks": 3215,
-        "cumulative_artists": 645,
+        "cumulative_artists": 647,
         "year": "2023"
       },
       {
         "time_period": "2024",
         "tracks_added": 87,
         "cumulative_tracks": 3302,
-        "cumulative_artists": 668,
+        "cumulative_artists": 670,
         "year": "2024"
       },
       {
         "time_period": "2025",
         "tracks_added": 117,
         "cumulative_tracks": 3419,
-        "cumulative_artists": 703,
+        "cumulative_artists": 705,
         "year": "2025"
       },
       {
         "time_period": "2026",
         "tracks_added": 102,
         "cumulative_tracks": 3521,
-        "cumulative_artists": 719,
+        "cumulative_artists": 721,
         "year": "2026"
       }
     ],
-    "data-020fc9c9edb7d7b707d6b79963b58e5f": [
+    "data-9b6ef6d2b857306948c60088475b75ba": [
       {
         "artist": "Alka Yagnik",
         "count": 1221,
-        "pct": 30.6
+        "pct": 30.5
       },
       {
         "artist": "Kumar Sanu",
@@ -386,13 +386,13 @@
         "pct": 3.4
       },
       {
-        "artist": "Nadeem Shravan",
-        "count": 129,
-        "pct": 3.2
+        "artist": "Sameer Anjaan",
+        "count": 132,
+        "pct": 3.3
       },
       {
-        "artist": "Pritam",
-        "count": 127,
+        "artist": "Nadeem Shravan",
+        "count": 129,
         "pct": 3.2
       }
     ],
@@ -458,75 +458,75 @@
         "y_pos": 9
       }
     ],
-    "data-0bd152f925428454289271b16104fea3": [
+    "data-3ee33dd8779800d8a9967a5f3a5a0ec1": [
       {
         "rank": 1,
-        "song": "Jaan - E - Jigar Jaaneman",
-        "artist": "Anuradha Paudwal, Kumar Sanu, Super Cassettes Industries Private Limited, Sameer Anjaan",
-        "time": "03:46 UTC",
+        "song": "Mere Khwabon Mein Jo Aaya",
+        "artist": "Alka Yagnik",
+        "time": "03:30 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Mon Mane Na",
-        "artist": "Zubeen Garg, June Banerjee, Jeet Gannguli, Priyo Chattapadhyay",
-        "time": "03:41 UTC",
+        "song": "Meri Aashiqui",
+        "artist": "Palak Muchhal, Arijit Singh, Mithoon, Irshad Kamil",
+        "time": "03:25 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Sajna da Dil Torya",
-        "artist": "Zeeshan Ali",
-        "time": "03:35 UTC",
+        "song": "Sanam Re",
+        "artist": "Mithoon, Arijit Singh",
+        "time": "03:20 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Hum Jaante Hai",
-        "artist": "Vinod Rathod, Alka Yagnik",
-        "time": "03:31 UTC",
+        "song": "It's Only Pyaar",
+        "artist": "Samidh, Rishi, Kunal Ganjawala, Monali Thakur",
+        "time": "03:15 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Boleto Diyechi Hridoyer Kotha",
-        "artist": "Habib Wahid, Nazmun Munira Nancy",
-        "time": "03:22 UTC",
+        "song": "Bol Na Halke Halke",
+        "artist": "Shankar-Ehsaan-Loy, Rahat Fateh Ali Khan, Mahalakshmi Iyer, Gulzar",
+        "time": "03:09 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Barbaad (From \"Saiyaara\")",
-        "artist": "The Rish, Jubin Nautiyal",
-        "time": "03:18 UTC",
+        "song": "Bhul Kore Jodi",
+        "artist": "Liza",
+        "time": "03:03 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Kaash Kahin Aisa Hota (From \"Mohra\")",
-        "artist": "Kumar Sanu",
-        "time": "03:11 UTC",
+        "song": "Bhul Kore Jodi",
+        "artist": "Liza",
+        "time": "03:02 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Saadi Galli Aaja",
-        "artist": "Rochak Kohli, Ayushmann Khurrana, Neeti Mohan",
-        "time": "03:05 UTC",
+        "song": "Tum Hi Ho",
+        "artist": "Arijit Singh, Mithoon",
+        "time": "02:56 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Chak De",
-        "artist": "Jatin-Lalit, Sonu Nigam, Sadhana Sargam, Prasoon Joshi",
-        "time": "03:00 UTC",
+        "song": "Tadpati Hai, Tarsati Hai",
+        "artist": "Anand Raj Anand, Udit Narayan, Alka Yagnik, Praveen Bhardwaj",
+        "time": "02:51 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Raaz Aankhein Teri",
-        "artist": "Arijit Singh, Rashmi Virag",
-        "time": "02:54 UTC",
+        "song": "Tauba Tumhare Ishare (From \"Chalte Chalte\")",
+        "artist": "Abhijeet, Alka Yagnik",
+        "time": "02:46 UTC",
         "y_pos": 9
       }
     ]
@@ -534,6 +534,6 @@
   "background": null,
   "_cardData": {
     "topSongsDataset": "data-f14555aea94040182052430fad69b54b",
-    "recentlyPlayedDataset": "data-0bd152f925428454289271b16104fea3"
+    "recentlyPlayedDataset": "data-3ee33dd8779800d8a9967a5f3a5a0ec1"
   }
 }
