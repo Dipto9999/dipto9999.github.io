@@ -684,7 +684,7 @@
             }
           ],
           "data": {
-            "name": "data-3ee33dd8779800d8a9967a5f3a5a0ec1"
+            "name": "data-6a764d0a6970c5acc8356a7b018cb1a4"
           },
           "height": 380,
           "resolve": {
@@ -960,75 +960,75 @@
         "y_pos": 9
       }
     ],
-    "data-3ee33dd8779800d8a9967a5f3a5a0ec1": [
+    "data-6a764d0a6970c5acc8356a7b018cb1a4": [
       {
         "rank": 1,
-        "song": "Mere Khwabon Mein Jo Aaya",
-        "artist": "Alka Yagnik",
-        "time": "03:30 UTC",
+        "song": "Aaj Ki Raat Naya",
+        "artist": "Sameer, Anand-Milind, Kumar Sanu, Alka Yagnik",
+        "time": "18:55 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Meri Aashiqui",
-        "artist": "Palak Muchhal, Arijit Singh, Mithoon, Irshad Kamil",
-        "time": "03:25 UTC",
+        "song": "Naam Kya Hai",
+        "artist": "Alka Yagnik, Udit Narayan",
+        "time": "18:49 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Sanam Re",
-        "artist": "Mithoon, Arijit Singh",
-        "time": "03:20 UTC",
+        "song": "Milan Abhi Aadha Adhura",
+        "artist": "Udit Narayan, Shreya Ghoshal",
+        "time": "18:43 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "It's Only Pyaar",
-        "artist": "Samidh, Rishi, Kunal Ganjawala, Monali Thakur",
-        "time": "03:15 UTC",
+        "song": "Khamoshiyan Gungunane Lagi - Pt. 2",
+        "artist": "Lata Mangeshkar, Sonu Nigam",
+        "time": "18:37 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Bol Na Halke Halke",
-        "artist": "Shankar-Ehsaan-Loy, Rahat Fateh Ali Khan, Mahalakshmi Iyer, Gulzar",
-        "time": "03:09 UTC",
+        "song": "Oh Baby",
+        "artist": "Udit Narayan, Kavita Krishnamurthy",
+        "time": "18:32 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Bhul Kore Jodi",
-        "artist": "Liza",
-        "time": "03:03 UTC",
+        "song": "Oi Tor Mayabi Chokh",
+        "artist": "Jeet Gannguli, Shreya Ghoshal",
+        "time": "18:25 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Bhul Kore Jodi",
-        "artist": "Liza",
-        "time": "03:02 UTC",
+        "song": "Mujhe Haq Hai - From \"Vivah",
+        "artist": "Udit Narayan, Shreya Ghoshal",
+        "time": "18:21 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Tum Hi Ho",
-        "artist": "Arijit Singh, Mithoon",
-        "time": "02:56 UTC",
+        "song": "Saathiya Bin Tere Dil Mane Na",
+        "artist": "Anand-Milind, Kumar Sanu, Alka Yagnik, Sameer Anjaan",
+        "time": "18:16 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Tadpati Hai, Tarsati Hai",
-        "artist": "Anand Raj Anand, Udit Narayan, Alka Yagnik, Praveen Bhardwaj",
-        "time": "02:51 UTC",
+        "song": "Chale Jaise Hawaien",
+        "artist": "KK, Vasundhara Das",
+        "time": "18:08 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Tauba Tumhare Ishare (From \"Chalte Chalte\")",
-        "artist": "Abhijeet, Alka Yagnik",
-        "time": "02:46 UTC",
+        "song": "Ghoonghat Ki Aadh Se",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "18:02 UTC",
         "y_pos": 9
       }
     ]
