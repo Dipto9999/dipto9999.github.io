@@ -194,7 +194,7 @@
             "text": "PSN Trophies",
             "anchor": "middle",
             "fontSize": 12,
-            "subtitle": "Total: 871",
+            "subtitle": "Total: 872",
             "subtitleFontSize": 9
           },
           "width": 110
@@ -270,7 +270,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 18,
-        "subtitle": "Total Playtime: 2873.1 Hrs",
+        "subtitle": "Total Playtime: 2880.0 Hrs",
         "subtitleFontSize": 13
       },
       "width": 130
@@ -327,59 +327,59 @@
       },
       {
         "type": "Bronze",
-        "count": 688
+        "count": 689
       }
     ],
     "data-e02f2c1edd48e33dbb5a48263f5a1ebf": [
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 43.63
+        "playtime_percentage": 43.47
       },
       {
         "name": "Batman: Arkham Knight",
         "playtime_forever": 172.36,
-        "playtime_percentage": 8.9
+        "playtime_percentage": 8.86
       },
       {
         "name": "Spider-Man",
         "playtime_forever": 166.1,
-        "playtime_percentage": 8.57
+        "playtime_percentage": 8.54
       },
       {
         "name": "Harvest Moon: AWL",
         "playtime_forever": 164.28,
-        "playtime_percentage": 8.48
+        "playtime_percentage": 8.45
       },
       {
         "name": "God of War",
         "playtime_forever": 161.51,
-        "playtime_percentage": 8.34
+        "playtime_percentage": 8.31
       },
       {
         "name": "Cyberpunk 2077",
         "playtime_forever": 118.96,
-        "playtime_percentage": 6.14
+        "playtime_percentage": 6.12
       },
       {
         "name": "LOTR Online",
         "playtime_forever": 95.7,
-        "playtime_percentage": 4.94
+        "playtime_percentage": 4.92
       },
       {
         "name": "God of War Ragnarok",
         "playtime_forever": 79.6,
-        "playtime_percentage": 4.11
+        "playtime_percentage": 4.09
       },
       {
         "name": "Grand Theft Auto VI",
-        "playtime_forever": 67.52,
-        "playtime_percentage": 3.48
+        "playtime_forever": 74.42,
+        "playtime_percentage": 3.83
       },
       {
         "name": "Telltale: Batman",
         "playtime_forever": 66.22,
-        "playtime_percentage": 3.42
+        "playtime_percentage": 3.41
       }
     ]
   }
