@@ -194,7 +194,7 @@
         },
         {
           "data": {
-            "name": "data-9b6ef6d2b857306948c60088475b75ba"
+            "name": "data-b5de4213681f8ab615c0a3d517436e4a"
           },
           "mark": {
             "type": "arc",
@@ -403,7 +403,7 @@
             }
           ],
           "data": {
-            "name": "data-f14555aea94040182052430fad69b54b"
+            "name": "data-2d1cc079d2bb4b22f21a4318a131fecf"
           },
           "height": 200,
           "resolve": {
@@ -574,7 +574,7 @@
             }
           ],
           "data": {
-            "name": "data-6a764d0a6970c5acc8356a7b018cb1a4"
+            "name": "data-7d95fee580d9ac0430bb12caff4b7823"
           },
           "height": 200,
           "resolve": {
@@ -679,7 +679,7 @@
         "year": "2026"
       }
     ],
-    "data-9b6ef6d2b857306948c60088475b75ba": [
+    "data-b5de4213681f8ab615c0a3d517436e4a": [
       {
         "artist": "Alka Yagnik",
         "count": 1221,
@@ -698,12 +698,12 @@
       {
         "artist": "Sonu Nigam",
         "count": 310,
-        "pct": 7.8
+        "pct": 7.7
       },
       {
         "artist": "Shreya Ghoshal",
         "count": 234,
-        "pct": 5.9
+        "pct": 5.8
       },
       {
         "artist": "Arijit Singh",
@@ -713,17 +713,17 @@
       {
         "artist": "Lata Mangeshkar",
         "count": 138,
-        "pct": 3.5
+        "pct": 3.4
+      },
+      {
+        "artist": "Sameer Anjaan",
+        "count": 137,
+        "pct": 3.4
       },
       {
         "artist": "Kishore Kumar",
         "count": 135,
         "pct": 3.4
-      },
-      {
-        "artist": "Sameer Anjaan",
-        "count": 132,
-        "pct": 3.3
       },
       {
         "artist": "Nadeem Shravan",
@@ -736,7 +736,7 @@
         "x": 0
       }
     ],
-    "data-f14555aea94040182052430fad69b54b": [
+    "data-2d1cc079d2bb4b22f21a4318a131fecf": [
       {
         "rank": 1,
         "song": "Maahi - Rock with Me",
@@ -787,86 +787,86 @@
       },
       {
         "rank": 9,
-        "song": "Bolte Bolte Cholte Cholte",
-        "artist": "Imran Mahmudul",
+        "song": "Oi Tor Mayabi Chokh",
+        "artist": "Jeet Gannguli, Shreya Ghoshal",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Oi Tor Mayabi Chokh",
-        "artist": "Jeet Gannguli, Shreya Ghoshal",
+        "song": "Bolte Bolte Cholte Cholte",
+        "artist": "Imran Mahmudul",
         "y_pos": 9
       }
     ],
-    "data-6a764d0a6970c5acc8356a7b018cb1a4": [
+    "data-7d95fee580d9ac0430bb12caff4b7823": [
       {
         "rank": 1,
-        "song": "Aaj Ki Raat Naya",
-        "artist": "Sameer, Anand-Milind, Kumar Sanu, Alka Yagnik",
-        "time": "18:55 UTC",
+        "song": "Dil Jigar Nazar Kya Hai",
+        "artist": "Nadeem Shravan, Kumar Sanu, Nawab Arzoo",
+        "time": "03:35 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Naam Kya Hai",
-        "artist": "Alka Yagnik, Udit Narayan",
-        "time": "18:49 UTC",
+        "song": "Tomay Dekhle Mone Hoy",
+        "artist": "Andrew Kishore, Kanak Chapa",
+        "time": "03:27 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Milan Abhi Aadha Adhura",
-        "artist": "Udit Narayan, Shreya Ghoshal",
-        "time": "18:43 UTC",
+        "song": "Ni**as In Paris",
+        "artist": "JAŸ-Z, Kanye West",
+        "time": "03:20 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Khamoshiyan Gungunane Lagi - Pt. 2",
-        "artist": "Lata Mangeshkar, Sonu Nigam",
-        "time": "18:37 UTC",
+        "song": "Chader Sathe Ami Debona",
+        "artist": "Andrew Kishore, Runa Laila",
+        "time": "03:16 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Oh Baby",
-        "artist": "Udit Narayan, Kavita Krishnamurthy",
-        "time": "18:32 UTC",
+        "song": "Banke Tera Jogi",
+        "artist": "Jatin-Lalit, Alka Yagnik, Sonu Nigam",
+        "time": "03:10 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Oi Tor Mayabi Chokh",
-        "artist": "Jeet Gannguli, Shreya Ghoshal",
-        "time": "18:25 UTC",
+        "song": "Bholi Si Surat",
+        "artist": "Uttam Singh, Lata Mangeshkar, Udit Narayan, Anand Bakshi",
+        "time": "03:04 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Mujhe Haq Hai - From \"Vivah",
-        "artist": "Udit Narayan, Shreya Ghoshal",
-        "time": "18:21 UTC",
+        "song": "Dheere Dheere Chalna",
+        "artist": "Alka Yagnik, Sonu Nigam",
+        "time": "02:59 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Saathiya Bin Tere Dil Mane Na",
-        "artist": "Anand-Milind, Kumar Sanu, Alka Yagnik, Sameer Anjaan",
-        "time": "18:16 UTC",
+        "song": "Jo Haal Dil Ka",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "02:53 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Chale Jaise Hawaien",
-        "artist": "KK, Vasundhara Das",
-        "time": "18:08 UTC",
+        "song": "Pehli Pehli Baar Jab",
+        "artist": "Kumar Sanu",
+        "time": "02:46 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Ghoonghat Ki Aadh Se",
-        "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "18:02 UTC",
+        "song": "Bolte Bolte Cholte Cholte",
+        "artist": "Imran Mahmudul",
+        "time": "02:41 UTC",
         "y_pos": 9
       }
     ]
