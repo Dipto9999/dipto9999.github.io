@@ -126,7 +126,7 @@
         },
         {
           "data": {
-            "name": "data-f899312f79bb6461478953a64f6afc03"
+            "name": "data-8c77a3d74d8019b3e4a209c93427cabf"
           },
           "mark": {
             "type": "bar",
@@ -193,7 +193,7 @@
             "text": "PSN Trophies",
             "anchor": "middle",
             "fontSize": 20,
-            "subtitle": "Total: 872",
+            "subtitle": "Total: 873",
             "subtitleFontSize": 14
           },
           "width": 250
@@ -207,7 +207,7 @@
     },
     {
       "data": {
-        "name": "data-4a1cfa71b0bb22fc80364731d441f427"
+        "name": "data-989745596caaa7ac3ec8ca3ebb4d4ee3"
       },
       "mark": {
         "type": "arc",
@@ -280,7 +280,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 26,
-        "subtitle": "Total Playtime: 2880.0 Hrs",
+        "subtitle": "Total Playtime: 2886.5 Hrs",
         "subtitleFontSize": 16
       },
       "width": 700
@@ -322,7 +322,7 @@
         "Value": 89
       }
     ],
-    "data-f899312f79bb6461478953a64f6afc03": [
+    "data-8c77a3d74d8019b3e4a209c93427cabf": [
       {
         "type": "Platinum",
         "count": 1
@@ -337,59 +337,59 @@
       },
       {
         "type": "Bronze",
-        "count": 689
+        "count": 690
       }
     ],
-    "data-4a1cfa71b0bb22fc80364731d441f427": [
+    "data-989745596caaa7ac3ec8ca3ebb4d4ee3": [
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 43.47
+        "playtime_percentage": 43.33
       },
       {
         "name": "Batman: Arkham Knight",
         "playtime_forever": 172.36,
-        "playtime_percentage": 8.86
+        "playtime_percentage": 8.83
       },
       {
         "name": "Spider-Man",
         "playtime_forever": 166.1,
-        "playtime_percentage": 8.54
+        "playtime_percentage": 8.51
       },
       {
         "name": "Harvest Moon: AWL",
         "playtime_forever": 164.28,
-        "playtime_percentage": 8.45
+        "playtime_percentage": 8.42
       },
       {
         "name": "God of War",
         "playtime_forever": 161.51,
-        "playtime_percentage": 8.31
+        "playtime_percentage": 8.28
       },
       {
         "name": "Cyberpunk 2077",
         "playtime_forever": 118.96,
-        "playtime_percentage": 6.12
+        "playtime_percentage": 6.1
       },
       {
         "name": "LOTR Online",
         "playtime_forever": 95.7,
-        "playtime_percentage": 4.92
+        "playtime_percentage": 4.91
+      },
+      {
+        "name": "Grand Theft Auto VI",
+        "playtime_forever": 80.89,
+        "playtime_percentage": 4.15
       },
       {
         "name": "God of War Ragnarok",
         "playtime_forever": 79.6,
-        "playtime_percentage": 4.09
-      },
-      {
-        "name": "Grand Theft Auto VI",
-        "playtime_forever": 74.42,
-        "playtime_percentage": 3.83
+        "playtime_percentage": 4.08
       },
       {
         "name": "Telltale: Batman",
         "playtime_forever": 66.22,
-        "playtime_percentage": 3.41
+        "playtime_percentage": 3.39
       }
     ]
   }
