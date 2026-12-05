@@ -189,12 +189,12 @@
             }
           ],
           "data": {
-            "name": "data-fdc4a808fc944b50b3ec906b94234630"
+            "name": "data-b5d2a2fb435433323e57c96adbefb4f3"
           }
         },
         {
           "data": {
-            "name": "data-b5de4213681f8ab615c0a3d517436e4a"
+            "name": "data-dadc697751a4f6260f9c6721c826fce6"
           },
           "mark": {
             "type": "arc",
@@ -403,7 +403,7 @@
             }
           ],
           "data": {
-            "name": "data-2d1cc079d2bb4b22f21a4318a131fecf"
+            "name": "data-507747fd5b1b7081ad298269b55d91a4"
           },
           "height": 200,
           "resolve": {
@@ -574,7 +574,7 @@
             }
           ],
           "data": {
-            "name": "data-b2f5ab2f967a4a04fb5d3449ae79a102"
+            "name": "data-847ad6067790a266e9116fcd64de1fea"
           },
           "height": 200,
           "resolve": {
@@ -607,7 +607,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-fdc4a808fc944b50b3ec906b94234630": [
+    "data-b5d2a2fb435433323e57c96adbefb4f3": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -654,46 +654,46 @@
         "time_period": "2023",
         "tracks_added": 457,
         "cumulative_tracks": 3215,
-        "cumulative_artists": 647,
+        "cumulative_artists": 648,
         "year": "2023"
       },
       {
         "time_period": "2024",
         "tracks_added": 87,
         "cumulative_tracks": 3302,
-        "cumulative_artists": 670,
+        "cumulative_artists": 671,
         "year": "2024"
       },
       {
         "time_period": "2025",
         "tracks_added": 117,
         "cumulative_tracks": 3419,
-        "cumulative_artists": 705,
+        "cumulative_artists": 706,
         "year": "2025"
       },
       {
         "time_period": "2026",
         "tracks_added": 102,
         "cumulative_tracks": 3521,
-        "cumulative_artists": 721,
+        "cumulative_artists": 722,
         "year": "2026"
       }
     ],
-    "data-b5de4213681f8ab615c0a3d517436e4a": [
+    "data-dadc697751a4f6260f9c6721c826fce6": [
       {
         "artist": "Alka Yagnik",
         "count": 1221,
-        "pct": 30.5
+        "pct": 30.4
       },
       {
         "artist": "Kumar Sanu",
         "count": 832,
-        "pct": 20.8
+        "pct": 20.7
       },
       {
         "artist": "Udit Narayan",
         "count": 727,
-        "pct": 18.2
+        "pct": 18.1
       },
       {
         "artist": "Sonu Nigam",
@@ -706,6 +706,11 @@
         "pct": 5.8
       },
       {
+        "artist": "Sameer Anjaan",
+        "count": 146,
+        "pct": 3.6
+      },
+      {
         "artist": "Arijit Singh",
         "count": 139,
         "pct": 3.5
@@ -713,11 +718,6 @@
       {
         "artist": "Lata Mangeshkar",
         "count": 138,
-        "pct": 3.4
-      },
-      {
-        "artist": "Sameer Anjaan",
-        "count": 137,
         "pct": 3.4
       },
       {
@@ -736,7 +736,7 @@
         "x": 0
       }
     ],
-    "data-2d1cc079d2bb4b22f21a4318a131fecf": [
+    "data-507747fd5b1b7081ad298269b55d91a4": [
       {
         "rank": 1,
         "song": "Maahi - Rock with Me",
@@ -770,7 +770,7 @@
       {
         "rank": 6,
         "song": "Chori Chori",
-        "artist": "Alka Yagnik, Sonu Nigam",
+        "artist": "Alka Yagnik, Sonu Nigam, Adnan Sami, Sameer Anjaan",
         "y_pos": 5
       },
       {
@@ -798,75 +798,75 @@
         "y_pos": 9
       }
     ],
-    "data-b2f5ab2f967a4a04fb5d3449ae79a102": [
+    "data-847ad6067790a266e9116fcd64de1fea": [
       {
         "rank": 1,
-        "song": "Aan Milo Ya Milne Se",
-        "artist": "Anu Malik, Udit Narayan, Kavita Krishnamurthy, Sameer Anjaan",
-        "time": "00:11 UTC",
+        "song": "Wat Wat Wat",
+        "artist": "Arijit Singh, Shashwat Singh",
+        "time": "04:32 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Sajana Saajna",
-        "artist": "Anand Raj Anand, Alka Yagnik, Abhijeet",
-        "time": "00:04 UTC",
+        "song": "Bolte Bolte Cholte Cholte",
+        "artist": "Imran Mahmudul",
+        "time": "04:27 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Lo Maan Liya (From \"Raaz Reboot\")",
-        "artist": "Arijit Singh",
-        "time": "23:57 UTC",
+        "song": "Kitna Pyaara Hai",
+        "artist": "Nadeem Shravan, Alka Yagnik, Udit Narayan, Sameer Anjaan",
+        "time": "04:23 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Dil Mein Sanam Ki Soorat",
-        "artist": "Alka Yagnik, Kumar Sanu",
-        "time": "23:52 UTC",
+        "song": "Dil Jigar Nazar Kya Hai",
+        "artist": "Nadeem Shravan, Kumar Sanu, Nawab Arzoo",
+        "time": "01:10 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Nahin Hona Tha",
-        "artist": "Alka Yagnik, Hema Sardesai, Udit Narayan, Sabri Brothers",
-        "time": "23:36 UTC",
+        "song": "Jo Haal Dil Ka",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "01:01 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Is Tarah Aashiqui Ka - Kumar Sanu Version",
-        "artist": "Kumar Sanu",
-        "time": "23:27 UTC",
+        "song": "Ishq Kameena",
+        "artist": "Sonu Nigam, Alka Yagnik",
+        "time": "00:54 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Dulhan Hum Le Jayenge",
-        "artist": "Alka Yagnik, Kumar Sanu, Sunita Rao",
-        "time": "22:31 UTC",
+        "song": "Kal Ho Naa Ho - Sad",
+        "artist": "Shankar-Ehsaan-Loy, Alka Yagnik, Richa Sharma, Sonu Nigam",
+        "time": "00:47 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Mere Khwabon Mein Jo Aaya",
-        "artist": "Alka Yagnik",
-        "time": "22:26 UTC",
+        "song": "Tujhe Pyar Karte Karte - Male Version",
+        "artist": "Sonu Nigam",
+        "time": "00:38 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Kaun Main Haan Tum",
-        "artist": "Udit Narayan, Alka Yagnik, Akshay Kumar, Bobby Deol, Kareena Kapoor, Bipasha Basu",
-        "time": "22:21 UTC",
+        "song": "Tumi Chader Jochona Naw",
+        "artist": "Sabina Yasmin, Andrew Kishore",
+        "time": "00:30 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Ek Dil Hai",
-        "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "22:14 UTC",
+        "song": "Tune Kaha Jab Se Haan (From \"Talaash\")",
+        "artist": "Shaan, Alka Yagnik",
+        "time": "00:25 UTC",
         "y_pos": 9
       }
     ]
