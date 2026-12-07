@@ -21,7 +21,7 @@
       "hconcat": [
         {
           "data": {
-            "name": "data-dadc697751a4f6260f9c6721c826fce6"
+            "name": "data-d305a3c31075ebf5bad3f75c00b9b76e"
           },
           "mark": {
             "type": "arc",
@@ -179,7 +179,7 @@
             }
           ],
           "data": {
-            "name": "data-eda6921100c1b49e0f350eec215adce1"
+            "name": "data-0d7085dfd7a3df0b716b35520f476f19"
           },
           "height": 260,
           "resolve": {
@@ -385,7 +385,7 @@
         }
       ],
       "data": {
-        "name": "data-b5d2a2fb435433323e57c96adbefb4f3"
+        "name": "data-32b4ee62c651e663de8b7c779494b263"
       }
     },
     {
@@ -702,7 +702,7 @@
             }
           ],
           "data": {
-            "name": "data-f432da215c6cde73b77658505aced6d8"
+            "name": "data-d3b376d9f90b9fe02d066db830b38e42"
           },
           "height": 260,
           "resolve": {
@@ -735,7 +735,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-dadc697751a4f6260f9c6721c826fce6": [
+    "data-d305a3c31075ebf5bad3f75c00b9b76e": [
       {
         "artist": "Alka Yagnik",
         "count": 1221,
@@ -763,8 +763,8 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "count": 146,
-        "pct": 3.6
+        "count": 153,
+        "pct": 3.8
       },
       {
         "artist": "Arijit Singh",
@@ -787,7 +787,7 @@
         "pct": 3.2
       }
     ],
-    "data-eda6921100c1b49e0f350eec215adce1": [
+    "data-0d7085dfd7a3df0b716b35520f476f19": [
       {
         "artist": "Alka Yagnik",
         "label": "Alka Yagnik (1,221)",
@@ -815,7 +815,7 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "label": "Sameer Anjaan (146)",
+        "label": "Sameer Anjaan (153)",
         "idx": 5
       },
       {
@@ -844,7 +844,7 @@
         "x": 0
       }
     ],
-    "data-b5d2a2fb435433323e57c96adbefb4f3": [
+    "data-32b4ee62c651e663de8b7c779494b263": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -863,7 +863,7 @@
         "time_period": "2019",
         "tracks_added": 710,
         "cumulative_tracks": 1603,
-        "cumulative_artists": 280,
+        "cumulative_artists": 281,
         "year": "2019"
       },
       {
@@ -978,75 +978,75 @@
         "y_pos": 9
       }
     ],
-    "data-f432da215c6cde73b77658505aced6d8": [
+    "data-d3b376d9f90b9fe02d066db830b38e42": [
       {
         "rank": 1,
-        "song": "Tu Tu Dil Mein",
-        "artist": "Udit Narayan, Anuradha Paudwal",
-        "time": "23:11 UTC",
+        "song": "Meri Neend Jaane Lagi Hai",
+        "artist": "Sonu Nigam, Alka Yagnik",
+        "time": "03:28 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Lekar Hum Diwana Dil",
-        "artist": "Asha Bhosle, Kishore Kumar, R. D. Burman",
-        "time": "23:06 UTC",
+        "song": "Dagariya Chalo",
+        "artist": "Udit Narayan, Alka Yagnik",
+        "time": "01:36 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Chupke Se Sun",
-        "artist": "Udit Narayan, Alka Yagnik",
-        "time": "23:00 UTC",
+        "song": "Yeh Pyaar Kya Hai",
+        "artist": "Alka Yagnik, Kavita Krishnamurthy, Kumar Sanu",
+        "time": "01:30 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Chupke Se Sun",
-        "artist": "Udit Narayan, Alka Yagnik",
-        "time": "22:55 UTC",
+        "song": "Tu Pyar Hai Kisi Aur Ka",
+        "artist": "Anuradha Paudwal, Kumar Sanu",
+        "time": "01:18 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Wat Wat Wat",
-        "artist": "Arijit Singh, Shashwat Singh",
-        "time": "04:32 UTC",
+        "song": "Chal Utth Bandeya",
+        "artist": "Sukhwinder Singh, Zeus, Raj Ranjodh",
+        "time": "01:11 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Bolte Bolte Cholte Cholte",
-        "artist": "Imran Mahmudul",
-        "time": "04:27 UTC",
+        "song": "Nilanjana - I - Se Pratham Prem Lal Phite Sada Moja",
+        "artist": "Nachiketa Chakraborty",
+        "time": "01:06 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Kitna Pyaara Hai",
-        "artist": "Nadeem Shravan, Alka Yagnik, Udit Narayan, Sameer Anjaan",
-        "time": "04:23 UTC",
+        "song": "Tera Hone Laga Hoon",
+        "artist": "Pritam, Atif Aslam, Alisha Chinai",
+        "time": "01:01 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Dil Jigar Nazar Kya Hai",
-        "artist": "Nadeem Shravan, Kumar Sanu, Nawab Arzoo",
-        "time": "01:10 UTC",
+        "song": "Aaj Meri Zindagi",
+        "artist": "Babul Supriyo, Alka Yagnik, Anu Malik, Dev Kohli",
+        "time": "00:55 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Jo Haal Dil Ka",
+        "song": "Woh Aankh Hi Kya",
         "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "01:01 UTC",
+        "time": "00:46 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Ishq Kameena",
-        "artist": "Sonu Nigam, Alka Yagnik",
-        "time": "00:54 UTC",
+        "song": "Mehfil Mein Baar Baar",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "00:39 UTC",
         "y_pos": 9
       }
     ]
