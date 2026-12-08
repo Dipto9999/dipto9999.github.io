@@ -21,7 +21,7 @@
       "hconcat": [
         {
           "data": {
-            "name": "data-d305a3c31075ebf5bad3f75c00b9b76e"
+            "name": "data-ef9b6e55b3f5fbcdd8999e01f5ebbf5a"
           },
           "mark": {
             "type": "arc",
@@ -179,7 +179,7 @@
             }
           ],
           "data": {
-            "name": "data-0d7085dfd7a3df0b716b35520f476f19"
+            "name": "data-85edaa0b7a1d7fee39c7a743b7af3028"
           },
           "height": 200,
           "resolve": {
@@ -385,7 +385,7 @@
         }
       ],
       "data": {
-        "name": "data-32b4ee62c651e663de8b7c779494b263"
+        "name": "data-d25b1ebac46a50e1d804912b30f4ac09"
       }
     },
     {
@@ -702,7 +702,7 @@
             }
           ],
           "data": {
-            "name": "data-9895d6fc4501e78c9c19d3b75b23c8f6"
+            "name": "data-4c14a0d66c7e4f53c0d30336b86f958d"
           },
           "height": 200,
           "resolve": {
@@ -735,7 +735,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-d305a3c31075ebf5bad3f75c00b9b76e": [
+    "data-ef9b6e55b3f5fbcdd8999e01f5ebbf5a": [
       {
         "artist": "Alka Yagnik",
         "count": 1221,
@@ -763,8 +763,8 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "count": 153,
-        "pct": 3.8
+        "count": 158,
+        "pct": 3.9
       },
       {
         "artist": "Arijit Singh",
@@ -787,7 +787,7 @@
         "pct": 3.2
       }
     ],
-    "data-0d7085dfd7a3df0b716b35520f476f19": [
+    "data-85edaa0b7a1d7fee39c7a743b7af3028": [
       {
         "artist": "Alka Yagnik",
         "label": "Alka Yagnik (1,221)",
@@ -815,7 +815,7 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "label": "Sameer Anjaan (153)",
+        "label": "Sameer Anjaan (158)",
         "idx": 5
       },
       {
@@ -844,7 +844,7 @@
         "x": 0
       }
     ],
-    "data-32b4ee62c651e663de8b7c779494b263": [
+    "data-d25b1ebac46a50e1d804912b30f4ac09": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -891,28 +891,28 @@
         "time_period": "2023",
         "tracks_added": 457,
         "cumulative_tracks": 3215,
-        "cumulative_artists": 648,
+        "cumulative_artists": 649,
         "year": "2023"
       },
       {
         "time_period": "2024",
         "tracks_added": 87,
         "cumulative_tracks": 3302,
-        "cumulative_artists": 671,
+        "cumulative_artists": 672,
         "year": "2024"
       },
       {
         "time_period": "2025",
         "tracks_added": 117,
         "cumulative_tracks": 3419,
-        "cumulative_artists": 706,
+        "cumulative_artists": 707,
         "year": "2025"
       },
       {
         "time_period": "2026",
         "tracks_added": 102,
         "cumulative_tracks": 3521,
-        "cumulative_artists": 722,
+        "cumulative_artists": 723,
         "year": "2026"
       }
     ],
@@ -978,75 +978,75 @@
         "y_pos": 9
       }
     ],
-    "data-9895d6fc4501e78c9c19d3b75b23c8f6": [
+    "data-4c14a0d66c7e4f53c0d30336b86f958d": [
       {
         "rank": 1,
-        "song": "Mujhe Haq Hai - From \"Vivah",
-        "artist": "Udit Narayan, Shreya Ghoshal",
-        "time": "04:32 UTC",
+        "song": "I Love You Bol Daal",
+        "artist": "Anu Malik, Sanjay Dutt, Govinda, Sonu Nigam, Alka Yagnik, Sudesh Bhosle, Nitin Raikwar",
+        "time": "17:42 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Tumsa Koi Pyaara",
-        "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "04:27 UTC",
+        "song": "Mujhe Haq Hai - From \"Vivah",
+        "artist": "Udit Narayan, Shreya Ghoshal",
+        "time": "04:32 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Do Dil Mil Rahe Hai",
-        "artist": "Kumar Sanu",
-        "time": "04:21 UTC",
+        "song": "Tumsa Koi Pyaara",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "04:27 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Ek Dil Hai",
-        "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "03:48 UTC",
+        "song": "Do Dil Mil Rahe Hai",
+        "artist": "Kumar Sanu",
+        "time": "04:21 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Abhi Abhi Aayi Jawani",
-        "artist": "Alka Yagnik",
-        "time": "03:42 UTC",
+        "song": "Ek Dil Hai",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "03:48 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Its Magic",
-        "artist": "Taz Stereo Nation, Rajesh Roshan",
-        "time": "03:36 UTC",
+        "song": "Abhi Abhi Aayi Jawani",
+        "artist": "Alka Yagnik",
+        "time": "03:42 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Nachle Ve",
-        "artist": "Vishal-Shekhar, Sonu Nigam, Sowmya Raoh, Javed Akhtar",
-        "time": "03:30 UTC",
+        "song": "Its Magic",
+        "artist": "Taz Stereo Nation, Rajesh Roshan",
+        "time": "03:36 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Khaike Paan Banaras Wala",
-        "artist": "Kishore Kumar, Kalyanji-Anandji",
-        "time": "03:18 UTC",
+        "song": "Nachle Ve",
+        "artist": "Vishal-Shekhar, Sonu Nigam, Sowmya Raoh, Javed Akhtar",
+        "time": "03:30 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Yeh Behki Behki Chaal",
-        "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "03:14 UTC",
+        "song": "Khaike Paan Banaras Wala",
+        "artist": "Kishore Kumar, Kalyanji-Anandji",
+        "time": "03:18 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Kehti Hai Dil Ki Lagi",
-        "artist": "Alka Yagnik, Kumar Sanu",
-        "time": "03:03 UTC",
+        "song": "Yeh Behki Behki Chaal",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "03:14 UTC",
         "y_pos": 9
       }
     ]
