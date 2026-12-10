@@ -21,7 +21,7 @@
       "hconcat": [
         {
           "data": {
-            "name": "data-503970161cae7b0d859a9b8bbd52423d"
+            "name": "data-3fe5409cd8520ca325291af89f60e983"
           },
           "mark": {
             "type": "arc",
@@ -179,7 +179,7 @@
             }
           ],
           "data": {
-            "name": "data-920bafe15d8ddaaef44d51efbd509186"
+            "name": "data-1445ffea2c004948a8f3041717486d6e"
           },
           "height": 260,
           "resolve": {
@@ -385,7 +385,7 @@
         }
       ],
       "data": {
-        "name": "data-d25b1ebac46a50e1d804912b30f4ac09"
+        "name": "data-6f9532ed380adbf1bd1d794f4ced22b8"
       }
     },
     {
@@ -702,7 +702,7 @@
             }
           ],
           "data": {
-            "name": "data-6240b0c2392ce9741da389734d02e995"
+            "name": "data-67fb97c2371033d31842545fa79b7819"
           },
           "height": 260,
           "resolve": {
@@ -735,16 +735,16 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-503970161cae7b0d859a9b8bbd52423d": [
+    "data-3fe5409cd8520ca325291af89f60e983": [
       {
         "artist": "Alka Yagnik",
         "count": 1221,
-        "pct": 30.3
+        "pct": 30.2
       },
       {
         "artist": "Kumar Sanu",
         "count": 832,
-        "pct": 20.7
+        "pct": 20.6
       },
       {
         "artist": "Udit Narayan",
@@ -763,13 +763,13 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "count": 163,
-        "pct": 4.0
+        "count": 172,
+        "pct": 4.3
       },
       {
         "artist": "Arijit Singh",
         "count": 139,
-        "pct": 3.5
+        "pct": 3.4
       },
       {
         "artist": "Lata Mangeshkar",
@@ -779,7 +779,7 @@
       {
         "artist": "Kishore Kumar",
         "count": 135,
-        "pct": 3.4
+        "pct": 3.3
       },
       {
         "artist": "Nadeem Shravan",
@@ -787,7 +787,7 @@
         "pct": 3.2
       }
     ],
-    "data-920bafe15d8ddaaef44d51efbd509186": [
+    "data-1445ffea2c004948a8f3041717486d6e": [
       {
         "artist": "Alka Yagnik",
         "label": "Alka Yagnik (1,221)",
@@ -815,7 +815,7 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "label": "Sameer Anjaan (163)",
+        "label": "Sameer Anjaan (172)",
         "idx": 5
       },
       {
@@ -844,7 +844,7 @@
         "x": 0
       }
     ],
-    "data-d25b1ebac46a50e1d804912b30f4ac09": [
+    "data-6f9532ed380adbf1bd1d794f4ced22b8": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -863,56 +863,56 @@
         "time_period": "2019",
         "tracks_added": 710,
         "cumulative_tracks": 1603,
-        "cumulative_artists": 281,
+        "cumulative_artists": 280,
         "year": "2019"
       },
       {
         "time_period": "2020",
         "tracks_added": 229,
         "cumulative_tracks": 1832,
-        "cumulative_artists": 381,
+        "cumulative_artists": 380,
         "year": "2020"
       },
       {
         "time_period": "2021",
         "tracks_added": 359,
         "cumulative_tracks": 2191,
-        "cumulative_artists": 430,
+        "cumulative_artists": 429,
         "year": "2021"
       },
       {
         "time_period": "2022",
         "tracks_added": 567,
         "cumulative_tracks": 2758,
-        "cumulative_artists": 554,
+        "cumulative_artists": 553,
         "year": "2022"
       },
       {
         "time_period": "2023",
         "tracks_added": 457,
         "cumulative_tracks": 3215,
-        "cumulative_artists": 649,
+        "cumulative_artists": 648,
         "year": "2023"
       },
       {
         "time_period": "2024",
         "tracks_added": 87,
         "cumulative_tracks": 3302,
-        "cumulative_artists": 672,
+        "cumulative_artists": 671,
         "year": "2024"
       },
       {
         "time_period": "2025",
         "tracks_added": 117,
         "cumulative_tracks": 3419,
-        "cumulative_artists": 707,
+        "cumulative_artists": 706,
         "year": "2025"
       },
       {
         "time_period": "2026",
         "tracks_added": 102,
         "cumulative_tracks": 3521,
-        "cumulative_artists": 723,
+        "cumulative_artists": 722,
         "year": "2026"
       }
     ],
@@ -978,75 +978,75 @@
         "y_pos": 9
       }
     ],
-    "data-6240b0c2392ce9741da389734d02e995": [
+    "data-67fb97c2371033d31842545fa79b7819": [
       {
         "rank": 1,
-        "song": "Dheere Dheere Chalna",
-        "artist": "Alka Yagnik, Sonu Nigam",
-        "time": "04:33 UTC",
+        "song": "I Love You",
+        "artist": "Kumar Sanu, Alisha Chinai",
+        "time": "18:37 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Nahin Jeena Yaar Bina",
-        "artist": "Udit Narayan, Kavita Krishnamurthy",
-        "time": "04:27 UTC",
+        "song": "Yeh Jo Mohabbat Hai",
+        "artist": "Kishore Kumar, R. D. Burman",
+        "time": "18:23 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Janam Janam",
-        "artist": "Pritam, Arijit Singh, Antara Mitra",
-        "time": "04:20 UTC",
+        "song": "Chirodini Tumi Je Aamar (Female Version) - From \"Amar Sangi\"",
+        "artist": "Asha Bhosle",
+        "time": "18:11 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Hum To Mashhor Hue Hain",
-        "artist": "Anuradha Paudwal",
-        "time": "04:16 UTC",
+        "song": "Seene Mein Dil Hai",
+        "artist": "Alka Yagnik, Kumar Sanu",
+        "time": "18:03 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Tera Rang Balle Balle",
-        "artist": "Jaspinder Narula, Sonu Nigam",
-        "time": "04:09 UTC",
+        "song": "Dil Cheer Ke Dekh",
+        "artist": "Kumar Sanu",
+        "time": "17:56 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Silsila Shuru Hua Pyar Ka",
-        "artist": "Udit Narayan, Alka Yagnik",
-        "time": "04:05 UTC",
+        "song": "Kaun Main Haan Tum",
+        "artist": "Udit Narayan, Alka Yagnik, Akshay Kumar, Bobby Deol, Kareena Kapoor, Bipasha Basu",
+        "time": "17:47 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Daddy Mummy Meri Shaadi",
-        "artist": "Asha Bhosle, Kumar Sanu",
-        "time": "03:59 UTC",
+        "song": "Mohabbat Dil Ka Sakoon",
+        "artist": "Nadeem Shravan, Alka Yagnik, Kumar Sanu, Udit Narayan, Sameer Anjaan",
+        "time": "17:40 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Nilanjana - I - Se Pratham Prem Lal Phite Sada Moja",
-        "artist": "Nachiketa Chakraborty",
-        "time": "03:53 UTC",
+        "song": "Mon Jane Na",
+        "artist": "Alka Yagnik, Shaan",
+        "time": "17:34 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Khuda Jaane",
-        "artist": "Zubeen Garg, Shyam Bhatt, Shreya Ghosal, Jeet Gannguli",
-        "time": "03:47 UTC",
+        "song": "Asha Chhilo Bhalobasa Chhilo",
+        "artist": "Kishore Kumar",
+        "time": "17:30 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Tujhse Bichad Ke",
-        "artist": "Anand Raj Anand, Udit Narayan, Sameer Anjaan",
-        "time": "03:43 UTC",
+        "song": "Mere Rang Mein Rangne Wali",
+        "artist": "S. P. Balasubrahmanyam",
+        "time": "17:25 UTC",
         "y_pos": 9
       }
     ]
