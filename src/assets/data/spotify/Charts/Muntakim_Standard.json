@@ -189,7 +189,7 @@
             }
           ],
           "data": {
-            "name": "data-43d29f500045aa15fe88e6b0a6505e1c"
+            "name": "data-44a3c15ba9d03996f29724a176a09508"
           }
         },
         {
@@ -684,7 +684,7 @@
             }
           ],
           "data": {
-            "name": "data-72473fd6d79e3614c0c6c0662ebb1d4e"
+            "name": "data-bed59d19b83de715502abac988382d3f"
           },
           "height": 380,
           "resolve": {
@@ -717,7 +717,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-43d29f500045aa15fe88e6b0a6505e1c": [
+    "data-44a3c15ba9d03996f29724a176a09508": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -783,9 +783,9 @@
       },
       {
         "time_period": "2026",
-        "tracks_added": 103,
-        "cumulative_tracks": 3522,
-        "cumulative_artists": 723,
+        "tracks_added": 104,
+        "cumulative_tracks": 3523,
+        "cumulative_artists": 727,
         "year": "2026"
       }
     ],
@@ -960,75 +960,75 @@
         "y_pos": 9
       }
     ],
-    "data-72473fd6d79e3614c0c6c0662ebb1d4e": [
+    "data-bed59d19b83de715502abac988382d3f": [
       {
         "rank": 1,
-        "song": "Dil (Shreya’S Version)",
-        "artist": "Pritam, Shreya Ghoshal, Kunaal Vermaa, Kaushik-Guddu",
-        "time": "04:13 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "22:34 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Ek Dil Hai",
-        "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "22:41 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "22:30 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Zamaana Deewana Ho Gaya",
-        "artist": "Vinod Rathod, Sapna Mukherjee",
-        "time": "22:36 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "22:26 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Zamaana Deewana Ho Gaya",
-        "artist": "Vinod Rathod, Sapna Mukherjee",
-        "time": "22:10 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "22:22 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "I Love You",
-        "artist": "Kumar Sanu, Alisha Chinai",
-        "time": "18:37 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "22:18 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Yeh Jo Mohabbat Hai",
-        "artist": "Kishore Kumar, R. D. Burman",
-        "time": "18:23 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "22:01 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Chirodini Tumi Je Aamar (Female Version) - From \"Amar Sangi\"",
-        "artist": "Asha Bhosle",
-        "time": "18:11 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "21:57 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Seene Mein Dil Hai",
-        "artist": "Alka Yagnik, Kumar Sanu",
-        "time": "18:03 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "21:53 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Dil Cheer Ke Dekh",
-        "artist": "Kumar Sanu",
-        "time": "17:56 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "21:40 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Kaun Main Haan Tum",
-        "artist": "Udit Narayan, Alka Yagnik, Akshay Kumar, Bobby Deol, Kareena Kapoor, Bipasha Basu",
-        "time": "17:47 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "21:32 UTC",
         "y_pos": 9
       }
     ]

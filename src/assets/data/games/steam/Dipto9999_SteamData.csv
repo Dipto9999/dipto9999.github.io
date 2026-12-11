@@ -64,7 +64,7 @@ appid,name,playtime_forever,img_icon_url,playtime_windows_forever,playtime_mac_f
 31250,Sam & Max 304: Beyond the Alley of the Dolls,0.0,d4f834ac9d48cd59645f453d0cb30655dee6f629,0,0,0,0,0,0,0,0,0,21
 8210,Sam & Max 102: Situation: Comedy,0.0,3a147dba083ba6afef23b62a663ffc400fd02af4,0,0,0,0,0,0,0,0,0,21
 10150,Prototype,0.0,c09d5f7b718a963b1f24162184c28d3293e8fd8c,0,0,0,0,0,0,0,0,0,21
-8870,BioShock Infinite,0.0,4ebaf5f9ee74f50152f7ff361debef7553fa0e4e,0,0,0,0,0,0,0,True,0,21
+8870,BioShock Infinite: Legacy Edition,0.0,4ebaf5f9ee74f50152f7ff361debef7553fa0e4e,0,0,0,0,0,0,0,True,0,21
 8850,BioShock 2,0.0,f5eda925c0e57373aaea4cae17b6f175115a8d54,0,0,0,0,0,0,0,True,0,21
 8330,Telltale Texas Hold'Em,0.0,4d89e4c932d44e3d5c70d54618a99f3b7f844d0f,0,0,0,0,0,0,0,0,0,21
 8320,Bone: The Great Cow Race,0.0,dc41c95dbe719e8a8b92235558bfb973c230191f,0,0,0,0,0,0,0,0,0,21
@@ -116,8 +116,8 @@ appid,name,playtime_forever,img_icon_url,playtime_windows_forever,playtime_mac_f
 553850,HELLDIVERS™ 2,0.0,5236dcc5d02b1f7aa199eef56253d20be87baef3,0,0,0,0,0,"[2, 5]",0,True,0,21
 448510,Overcooked,0.0,0f8cb2d03134bfbc0536dcc9a476d9ba3a1e67f5,0,0,0,0,0,0,0,True,0,21
 391540,Undertale,0.0,2ce672b89b63ec1e70d2f12862e72eb4a33e9268,0,0,0,0,0,0,0,0,0,21
-409710,BioShock Remastered,0.0,eb72262cd3ccc3219dd76392be3b60a4b6cbfd38,0,0,0,0,0,0,0,True,0,21
-409720,BioShock 2 Remastered,0.0,97527a02b36f8ac4aba21005c2d953cc908a08e1,0,0,0,0,0,[5],0,True,0,21
+409710,BioShock: Legacy Edition,0.0,eb72262cd3ccc3219dd76392be3b60a4b6cbfd38,0,0,0,0,0,0,0,True,0,21
+409720,BioShock 2: Legacy Edition,0.0,97527a02b36f8ac4aba21005c2d953cc908a08e1,0,0,0,0,0,[5],0,True,0,21
 429570,The Walking Dead: Michonne,0.0,f75fb34d85b69cf28c5e8283a52d40aa09a33b01,0,0,0,0,0,"[2, 5]",0,True,0,21
 250320,The Wolf Among Us,0.0,dee5f1476ddd237ed9faab86b59cb9ca9b275faa,0,0,0,0,0,"[1, 2, 5]",0,True,0,21
 238320,Outlast,0.0,46bd3df92d4693d3b2af113bf8f31c2cbdadb20a,0,0,0,0,0,"[1, 2, 5]",0,True,0,21
