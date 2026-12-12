@@ -187,12 +187,12 @@
         }
       ],
       "data": {
-        "name": "data-44a3c15ba9d03996f29724a176a09508"
+        "name": "data-820c4e9e5f43a285d9dc824619fa05b9"
       }
     },
     {
       "data": {
-        "name": "data-8ce42bc9b0929ef976ad1fd4582d4f50"
+        "name": "data-e1d9e9f75a5614a9dc47acde460bc03f"
       },
       "mark": {
         "type": "arc",
@@ -272,93 +272,93 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-44a3c15ba9d03996f29724a176a09508": [
+    "data-820c4e9e5f43a285d9dc824619fa05b9": [
       {
         "time_period": "2017",
         "tracks_added": 334,
         "cumulative_tracks": 334,
-        "cumulative_artists": 96,
+        "cumulative_artists": 95,
         "year": "2017"
       },
       {
         "time_period": "2018",
         "tracks_added": 559,
         "cumulative_tracks": 893,
-        "cumulative_artists": 146,
+        "cumulative_artists": 145,
         "year": "2018"
       },
       {
         "time_period": "2019",
         "tracks_added": 710,
         "cumulative_tracks": 1603,
-        "cumulative_artists": 280,
+        "cumulative_artists": 279,
         "year": "2019"
       },
       {
         "time_period": "2020",
         "tracks_added": 229,
         "cumulative_tracks": 1832,
-        "cumulative_artists": 380,
+        "cumulative_artists": 379,
         "year": "2020"
       },
       {
         "time_period": "2021",
         "tracks_added": 359,
         "cumulative_tracks": 2191,
-        "cumulative_artists": 429,
+        "cumulative_artists": 428,
         "year": "2021"
       },
       {
         "time_period": "2022",
         "tracks_added": 567,
         "cumulative_tracks": 2758,
-        "cumulative_artists": 553,
+        "cumulative_artists": 552,
         "year": "2022"
       },
       {
         "time_period": "2023",
         "tracks_added": 457,
         "cumulative_tracks": 3215,
-        "cumulative_artists": 648,
+        "cumulative_artists": 647,
         "year": "2023"
       },
       {
         "time_period": "2024",
         "tracks_added": 87,
         "cumulative_tracks": 3302,
-        "cumulative_artists": 671,
+        "cumulative_artists": 670,
         "year": "2024"
       },
       {
         "time_period": "2025",
         "tracks_added": 117,
         "cumulative_tracks": 3419,
-        "cumulative_artists": 706,
+        "cumulative_artists": 705,
         "year": "2025"
       },
       {
         "time_period": "2026",
         "tracks_added": 104,
         "cumulative_tracks": 3523,
-        "cumulative_artists": 727,
+        "cumulative_artists": 726,
         "year": "2026"
       }
     ],
-    "data-8ce42bc9b0929ef976ad1fd4582d4f50": [
+    "data-e1d9e9f75a5614a9dc47acde460bc03f": [
       {
         "artist": "Alka Yagnik",
-        "count": 1221,
-        "pct": 30.2
+        "count": 1199,
+        "pct": 29.8
       },
       {
         "artist": "Kumar Sanu",
         "count": 832,
-        "pct": 20.6
+        "pct": 20.7
       },
       {
         "artist": "Udit Narayan",
         "count": 727,
-        "pct": 18.0
+        "pct": 18.1
       },
       {
         "artist": "Sonu Nigam",
@@ -378,12 +378,12 @@
       {
         "artist": "Lata Mangeshkar",
         "count": 139,
-        "pct": 3.4
+        "pct": 3.5
       },
       {
         "artist": "Arijit Singh",
         "count": 139,
-        "pct": 3.4
+        "pct": 3.5
       },
       {
         "artist": "Kishore Kumar",
@@ -458,75 +458,75 @@
         "y_pos": 9
       }
     ],
-    "data-bed59d19b83de715502abac988382d3f": [
+    "data-425de0b2876d91e6b38147690a24f62e": [
       {
         "rank": 1,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "22:34 UTC",
+        "time": "06:43 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "22:30 UTC",
+        "time": "02:44 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "22:26 UTC",
+        "time": "02:41 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "22:22 UTC",
+        "time": "02:37 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "22:18 UTC",
+        "time": "02:33 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "22:01 UTC",
+        "time": "02:29 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:57 UTC",
+        "time": "02:25 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:53 UTC",
+        "time": "02:21 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:40 UTC",
+        "time": "02:18 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
         "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:32 UTC",
+        "time": "02:14 UTC",
         "y_pos": 9
       }
     ]
@@ -534,6 +534,6 @@
   "background": null,
   "_cardData": {
     "topSongsDataset": "data-2ba5a7fd098c33b6dd04d9e38b89a8e3",
-    "recentlyPlayedDataset": "data-bed59d19b83de715502abac988382d3f"
+    "recentlyPlayedDataset": "data-425de0b2876d91e6b38147690a24f62e"
   }
 }
