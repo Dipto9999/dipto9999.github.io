@@ -194,7 +194,7 @@
             "text": "PSN Trophies",
             "anchor": "middle",
             "fontSize": 20,
-            "subtitle": "Total: 880",
+            "subtitle": "Total: 881",
             "subtitleFontSize": 14
           },
           "width": 250
@@ -338,7 +338,7 @@
       },
       {
         "type": "Bronze",
-        "count": 697
+        "count": 698
       }
     ],
     "data-e02f2c1edd48e33dbb5a48263f5a1ebf": [
