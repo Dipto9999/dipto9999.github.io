@@ -126,7 +126,7 @@
         },
         {
           "data": {
-            "name": "data-85a4f0404d51b5acbbdcb7fc648ead6f"
+            "name": "data-c6b451f4d6c10544d093032de298790f"
           },
           "mark": {
             "type": "bar",
@@ -193,7 +193,7 @@
             "text": "PSN Trophies",
             "anchor": "middle",
             "fontSize": 20,
-            "subtitle": "Total: 880",
+            "subtitle": "Total: 881",
             "subtitleFontSize": 14
           },
           "width": 250
@@ -322,7 +322,7 @@
         "Value": 90
       }
     ],
-    "data-85a4f0404d51b5acbbdcb7fc648ead6f": [
+    "data-c6b451f4d6c10544d093032de298790f": [
       {
         "type": "Platinum",
         "count": 1
@@ -337,7 +337,7 @@
       },
       {
         "type": "Bronze",
-        "count": 697
+        "count": 698
       }
     ],
     "data-a60f4d507381a34ee2f66d65d2515e2c": [
