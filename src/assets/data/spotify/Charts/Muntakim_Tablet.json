@@ -21,7 +21,7 @@
       "hconcat": [
         {
           "data": {
-            "name": "data-d49e9c241cc621684b7f2f260093e032"
+            "name": "data-c2bcc776ea106d22f3c37a9fec50203f"
           },
           "mark": {
             "type": "arc",
@@ -179,7 +179,7 @@
             }
           ],
           "data": {
-            "name": "data-5773ad2d50d4034752cd676bcdf59e9b"
+            "name": "data-bfa0c7c38561f4380b6e3862cc0cb24f"
           },
           "height": 260,
           "resolve": {
@@ -385,7 +385,7 @@
         }
       ],
       "data": {
-        "name": "data-820c4e9e5f43a285d9dc824619fa05b9"
+        "name": "data-f641171a34ba51f004d1980b58dde25a"
       }
     },
     {
@@ -702,7 +702,7 @@
             }
           ],
           "data": {
-            "name": "data-d74d9c73299e18419b859025942ba51e"
+            "name": "data-cabdaaeb257743d6699f13797ac13143"
           },
           "height": 260,
           "resolve": {
@@ -735,7 +735,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-d49e9c241cc621684b7f2f260093e032": [
+    "data-c2bcc776ea106d22f3c37a9fec50203f": [
       {
         "artist": "Alka Yagnik",
         "count": 1199,
@@ -763,8 +763,8 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "count": 190,
-        "pct": 4.7
+        "count": 196,
+        "pct": 4.9
       },
       {
         "artist": "Lata Mangeshkar",
@@ -787,7 +787,7 @@
         "pct": 3.2
       }
     ],
-    "data-5773ad2d50d4034752cd676bcdf59e9b": [
+    "data-bfa0c7c38561f4380b6e3862cc0cb24f": [
       {
         "artist": "Alka Yagnik",
         "label": "Alka Yagnik (1,199)",
@@ -815,7 +815,7 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "label": "Sameer Anjaan (190)",
+        "label": "Sameer Anjaan (196)",
         "idx": 5
       },
       {
@@ -844,7 +844,7 @@
         "x": 0
       }
     ],
-    "data-820c4e9e5f43a285d9dc824619fa05b9": [
+    "data-f641171a34ba51f004d1980b58dde25a": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -910,8 +910,8 @@
       },
       {
         "time_period": "2026",
-        "tracks_added": 104,
-        "cumulative_tracks": 3523,
+        "tracks_added": 105,
+        "cumulative_tracks": 3524,
         "cumulative_artists": 726,
         "year": "2026"
       }
@@ -978,75 +978,75 @@
         "y_pos": 9
       }
     ],
-    "data-d74d9c73299e18419b859025942ba51e": [
+    "data-cabdaaeb257743d6699f13797ac13143": [
       {
         "rank": 1,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "04:14 UTC",
+        "song": "Prithibir Joto Sukh",
+        "artist": "Habib Wahid, Nancy",
+        "time": "01:58 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "02:10 UTC",
+        "song": "Bhalobasa Dao Bhalobasa Nao",
+        "artist": "Habib Wahid",
+        "time": "01:50 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "01:40 UTC",
+        "song": "Hariye Fela Bhalobasha",
+        "artist": "Habib Wahid",
+        "time": "01:46 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "01:36 UTC",
+        "song": "Din Gelo",
+        "artist": "Habib Wahid",
+        "time": "01:42 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "01:33 UTC",
+        "song": "Valobashbo Bashbo Re - Version 1",
+        "artist": "Habib Wahid",
+        "time": "01:36 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:41 UTC",
+        "song": "Tomake Chere Ami",
+        "artist": "Habib Wahid, Tulsi Kumar, Savvy, S.A. Haque Olaki",
+        "time": "01:31 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:38 UTC",
+        "song": "Ami Tomar Moner Vitor",
+        "artist": "Habib Wahid, Nancy",
+        "time": "01:27 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:34 UTC",
+        "song": "Boleto Diyechi Hridoyer Kotha",
+        "artist": "Habib Wahid, Nazmun Munira Nancy",
+        "time": "01:21 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:26 UTC",
+        "song": "Boleto Diyechi Hridoyer Kotha",
+        "artist": "Habib Wahid, Nazmun Munira Nancy",
+        "time": "22:23 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-        "time": "21:22 UTC",
+        "song": "Mayya",
+        "artist": "A.R. Rahman, Mariam Toller, Chinmayi, KIRTI SAGATHIA",
+        "time": "20:44 UTC",
         "y_pos": 9
       }
     ]
