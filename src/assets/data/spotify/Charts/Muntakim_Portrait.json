@@ -187,7 +187,7 @@
         }
       ],
       "data": {
-        "name": "data-f641171a34ba51f004d1980b58dde25a"
+        "name": "data-ce323dce97e4d99837b3b8bc077bdfa3"
       }
     },
     {
@@ -272,7 +272,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-f641171a34ba51f004d1980b58dde25a": [
+    "data-ce323dce97e4d99837b3b8bc077bdfa3": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -338,8 +338,8 @@
       },
       {
         "time_period": "2026",
-        "tracks_added": 105,
-        "cumulative_tracks": 3524,
+        "tracks_added": 107,
+        "cumulative_tracks": 3526,
         "cumulative_artists": 726,
         "year": "2026"
       }
@@ -458,75 +458,75 @@
         "y_pos": 9
       }
     ],
-    "data-cabdaaeb257743d6699f13797ac13143": [
+    "data-9c75282f674b206631940241b7d5b96e": [
       {
         "rank": 1,
-        "song": "Prithibir Joto Sukh",
+        "song": "Haway Haway Dolna Dole",
         "artist": "Habib Wahid, Nancy",
-        "time": "01:58 UTC",
+        "time": "02:20 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Bhalobasa Dao Bhalobasa Nao",
+        "song": "Doob",
         "artist": "Habib Wahid",
-        "time": "01:50 UTC",
+        "time": "02:15 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Hariye Fela Bhalobasha",
+        "song": "Shopner Cheyeo Modhur",
         "artist": "Habib Wahid",
-        "time": "01:46 UTC",
+        "time": "02:10 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Din Gelo",
-        "artist": "Habib Wahid",
-        "time": "01:42 UTC",
+        "song": "Didha",
+        "artist": "Habib Wahid, Nancy",
+        "time": "02:06 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Valobashbo Bashbo Re - Version 1",
-        "artist": "Habib Wahid",
-        "time": "01:36 UTC",
+        "song": "Prithibir Joto Sukh",
+        "artist": "Habib Wahid, Nancy",
+        "time": "01:58 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Tomake Chere Ami",
-        "artist": "Habib Wahid, Tulsi Kumar, Savvy, S.A. Haque Olaki",
-        "time": "01:31 UTC",
+        "song": "Bhalobasa Dao Bhalobasa Nao",
+        "artist": "Habib Wahid",
+        "time": "01:50 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Ami Tomar Moner Vitor",
-        "artist": "Habib Wahid, Nancy",
-        "time": "01:27 UTC",
+        "song": "Hariye Fela Bhalobasha",
+        "artist": "Habib Wahid",
+        "time": "01:46 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Boleto Diyechi Hridoyer Kotha",
-        "artist": "Habib Wahid, Nazmun Munira Nancy",
-        "time": "01:21 UTC",
+        "song": "Din Gelo",
+        "artist": "Habib Wahid",
+        "time": "01:42 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Boleto Diyechi Hridoyer Kotha",
-        "artist": "Habib Wahid, Nazmun Munira Nancy",
-        "time": "22:23 UTC",
+        "song": "Valobashbo Bashbo Re - Version 1",
+        "artist": "Habib Wahid",
+        "time": "01:36 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Mayya",
-        "artist": "A.R. Rahman, Mariam Toller, Chinmayi, KIRTI SAGATHIA",
-        "time": "20:44 UTC",
+        "song": "Tomake Chere Ami",
+        "artist": "Habib Wahid, Tulsi Kumar, Savvy, S.A. Haque Olaki",
+        "time": "01:31 UTC",
         "y_pos": 9
       }
     ]
@@ -534,6 +534,6 @@
   "background": null,
   "_cardData": {
     "topSongsDataset": "data-2ba5a7fd098c33b6dd04d9e38b89a8e3",
-    "recentlyPlayedDataset": "data-cabdaaeb257743d6699f13797ac13143"
+    "recentlyPlayedDataset": "data-9c75282f674b206631940241b7d5b96e"
   }
 }
