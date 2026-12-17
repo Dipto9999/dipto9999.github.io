@@ -189,12 +189,12 @@
             }
           ],
           "data": {
-            "name": "data-ce323dce97e4d99837b3b8bc077bdfa3"
+            "name": "data-f3c0a2938360b7206bef0e645f21565e"
           }
         },
         {
           "data": {
-            "name": "data-838e5ddb8c108e66115fae835c455fe2"
+            "name": "data-0635b0796fb21016325c8310b3c6243e"
           },
           "mark": {
             "type": "arc",
@@ -574,7 +574,7 @@
             }
           ],
           "data": {
-            "name": "data-cc8ea9deb655031fed5ebe570bbb8383"
+            "name": "data-cb6655c53af5e2fb85523a446624ae60"
           },
           "height": 200,
           "resolve": {
@@ -607,7 +607,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-ce323dce97e4d99837b3b8bc077bdfa3": [
+    "data-f3c0a2938360b7206bef0e645f21565e": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -626,79 +626,79 @@
         "time_period": "2019",
         "tracks_added": 710,
         "cumulative_tracks": 1603,
-        "cumulative_artists": 279,
+        "cumulative_artists": 282,
         "year": "2019"
       },
       {
         "time_period": "2020",
         "tracks_added": 229,
         "cumulative_tracks": 1832,
-        "cumulative_artists": 379,
+        "cumulative_artists": 382,
         "year": "2020"
       },
       {
         "time_period": "2021",
-        "tracks_added": 359,
-        "cumulative_tracks": 2191,
-        "cumulative_artists": 428,
+        "tracks_added": 358,
+        "cumulative_tracks": 2190,
+        "cumulative_artists": 430,
         "year": "2021"
       },
       {
         "time_period": "2022",
         "tracks_added": 567,
-        "cumulative_tracks": 2758,
-        "cumulative_artists": 552,
+        "cumulative_tracks": 2757,
+        "cumulative_artists": 554,
         "year": "2022"
       },
       {
         "time_period": "2023",
         "tracks_added": 457,
-        "cumulative_tracks": 3215,
-        "cumulative_artists": 647,
+        "cumulative_tracks": 3214,
+        "cumulative_artists": 648,
         "year": "2023"
       },
       {
         "time_period": "2024",
         "tracks_added": 87,
-        "cumulative_tracks": 3302,
-        "cumulative_artists": 670,
+        "cumulative_tracks": 3301,
+        "cumulative_artists": 671,
         "year": "2024"
       },
       {
         "time_period": "2025",
         "tracks_added": 117,
-        "cumulative_tracks": 3419,
-        "cumulative_artists": 705,
+        "cumulative_tracks": 3418,
+        "cumulative_artists": 706,
         "year": "2025"
       },
       {
         "time_period": "2026",
-        "tracks_added": 107,
+        "tracks_added": 108,
         "cumulative_tracks": 3526,
-        "cumulative_artists": 726,
+        "cumulative_artists": 727,
         "year": "2026"
       }
     ],
-    "data-838e5ddb8c108e66115fae835c455fe2": [
+    "data-0635b0796fb21016325c8310b3c6243e": [
       {
         "artist": "Alka Yagnik",
         "count": 1199,
-        "pct": 29.7
+        "pct": 29.6
       },
       {
         "artist": "Kumar Sanu",
         "count": 832,
-        "pct": 20.6
+        "pct": 20.5
       },
       {
         "artist": "Udit Narayan",
         "count": 727,
-        "pct": 18.0
+        "pct": 17.9
       },
       {
         "artist": "Sonu Nigam",
         "count": 310,
-        "pct": 7.7
+        "pct": 7.6
       },
       {
         "artist": "Shreya Ghoshal",
@@ -707,8 +707,8 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "count": 197,
-        "pct": 4.9
+        "count": 208,
+        "pct": 5.1
       },
       {
         "artist": "Lata Mangeshkar",
@@ -798,75 +798,75 @@
         "y_pos": 9
       }
     ],
-    "data-cc8ea9deb655031fed5ebe570bbb8383": [
+    "data-cb6655c53af5e2fb85523a446624ae60": [
       {
         "rank": 1,
-        "song": "Maye Ni Maye",
-        "artist": "Lata Mangeshkar",
-        "time": "21:20 UTC",
+        "song": "Andekhi Anjaani",
+        "artist": "Rahul Sharma, Lata Mangeshkar, Udit Narayan, Anand Bakshi",
+        "time": "04:01 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Aati Kya Khandala",
-        "artist": "Jatin-Lalit, Aamir Khan, Alka Yagnik, Nitin Raikwar",
-        "time": "21:16 UTC",
+        "song": "Shukriya Shukriya",
+        "artist": "Alka Yagnik, Udit Narayan",
+        "time": "03:52 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Yeh Dil Aashiqana",
-        "artist": "Kumar Sanu, Alka Yagnik",
-        "time": "21:12 UTC",
+        "song": "Tumse Milke Dil Ka",
+        "artist": "Sonu Nigam, Sabri Brothers",
+        "time": "03:45 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Palkein Ho Khuli Ya Bandh",
-        "artist": "Anu Malik, Kumar Sanu, Alka Yagnik, Rani Malik",
-        "time": "19:39 UTC",
+        "song": "Ami Tomar Moner Vitor",
+        "artist": "Habib Wahid, Nancy",
+        "time": "03:38 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Oh My Darling",
-        "artist": "Rahul Sharma, Alisha Chinai, Sonu Nigam, Anand Bakshi",
-        "time": "19:33 UTC",
+        "song": "Ami Tomar Moner Vitor",
+        "artist": "Habib Wahid, Nancy",
+        "time": "03:31 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Pyar Hua Iqrar Hua",
-        "artist": "Manna Dey, Lata Mangeshkar",
-        "time": "19:26 UTC",
+        "song": "Boleto Diyechi Hridoyer Kotha",
+        "artist": "Habib Wahid, Nazmun Munira Nancy",
+        "time": "03:24 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Kam Se Kam Itna Kaha Hota",
-        "artist": "Alka Yagnik, Mukul Agarwal",
-        "time": "19:21 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "03:15 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Kam Se Kam Itna Kaha Hota",
-        "artist": "Alka Yagnik, Mukul Agarwal",
-        "time": "17:24 UTC",
+        "song": "Meri Mehbooba",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "02:38 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Chori Chori Chupke Chupke - From \"Chori Chori Chupke Chupke\"",
-        "artist": "Alka Yagnik, Babul Supriyo",
-        "time": "17:18 UTC",
+        "song": "Tere Dar Par Sanam - Female Version",
+        "artist": "Sadhana Sargam",
+        "time": "21:26 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Mere Khwabon Mein Tu",
-        "artist": "Alka Yagnik, Kumar Sanu",
-        "time": "17:10 UTC",
+        "song": "Maye Ni Maye",
+        "artist": "Lata Mangeshkar",
+        "time": "21:20 UTC",
         "y_pos": 9
       }
     ]

@@ -270,7 +270,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 12,
-        "subtitle": "Total Playtime: 2962.0 Hrs",
+        "subtitle": "Total Playtime: 2963.0 Hrs",
         "subtitleFontSize": 10
       },
       "width": 90
@@ -334,7 +334,7 @@
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 41.79
+        "playtime_percentage": 41.77
       },
       {
         "name": "Batman: Arkham Knight",
@@ -358,8 +358,8 @@
       },
       {
         "name": "Grand Theft Auto VI",
-        "playtime_forever": 152.69,
-        "playtime_percentage": 7.55
+        "playtime_forever": 153.66,
+        "playtime_percentage": 7.59
       },
       {
         "name": "Cyberpunk 2077",
@@ -374,7 +374,7 @@
       {
         "name": "God of War Ragnarok",
         "playtime_forever": 79.6,
-        "playtime_percentage": 3.94
+        "playtime_percentage": 3.93
       },
       {
         "name": "Telltale: Batman",
