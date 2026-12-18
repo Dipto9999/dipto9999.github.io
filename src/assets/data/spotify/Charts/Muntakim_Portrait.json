@@ -192,7 +192,7 @@
     },
     {
       "data": {
-        "name": "data-0635b0796fb21016325c8310b3c6243e"
+        "name": "data-ce453ed11c3f95abca83e6b565a68ccf"
       },
       "mark": {
         "type": "arc",
@@ -344,11 +344,11 @@
         "year": "2026"
       }
     ],
-    "data-0635b0796fb21016325c8310b3c6243e": [
+    "data-ce453ed11c3f95abca83e6b565a68ccf": [
       {
         "artist": "Alka Yagnik",
         "count": 1199,
-        "pct": 29.6
+        "pct": 29.5
       },
       {
         "artist": "Kumar Sanu",
@@ -372,8 +372,8 @@
       },
       {
         "artist": "Sameer Anjaan",
-        "count": 208,
-        "pct": 5.1
+        "count": 218,
+        "pct": 5.4
       },
       {
         "artist": "Lata Mangeshkar",
@@ -388,7 +388,7 @@
       {
         "artist": "Kishore Kumar",
         "count": 136,
-        "pct": 3.4
+        "pct": 3.3
       },
       {
         "artist": "Nadeem Shravan",
@@ -458,75 +458,75 @@
         "y_pos": 9
       }
     ],
-    "data-7a08f57f7de4d67cbc981f13c19b89d6": [
+    "data-95a016b574c1c8d002850a1d8b4a75b4": [
       {
         "rank": 1,
-        "song": "Gale Lag Ja - Version 1",
-        "artist": "Pritam, Javed Ali, Banjyotsna, Ashish Pandit",
-        "time": "01:46 UTC",
+        "song": "Shukran Allah",
+        "artist": "Salim–Sulaiman, Sonu Nigam, Shreya Ghoshal, Salim Merchant",
+        "time": "21:02 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Soni Soni",
-        "artist": "Jatin-Lalit, Udit Narayan, Jaspinder Narula, Udbhav, Manohar Shetty, Ishaan, Shweta Pandit, Sonali Bhatawdekar, Pritha Mazumdar, Anand Bakshi",
-        "time": "01:41 UTC",
+        "song": "Koi Ladki Hai",
+        "artist": "Uttam Singh, Lata Mangeshkar, Udit Narayan, Anand Bakshi",
+        "time": "20:57 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Soni Soni",
-        "artist": "Jatin-Lalit, Udit Narayan, Jaspinder Narula, Udbhav, Manohar Shetty, Ishaan, Shweta Pandit, Sonali Bhatawdekar, Pritha Mazumdar, Anand Bakshi",
-        "time": "01:39 UTC",
+        "song": "Koi Ladki Hai",
+        "artist": "Uttam Singh, Lata Mangeshkar, Udit Narayan, Anand Bakshi",
+        "time": "19:25 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Main Tujhko Bhaga Laya",
-        "artist": "Anand-Milind, Kumar Sanu, Alka Yagnik, Sameer Anjaan",
-        "time": "01:29 UTC",
+        "song": "Tor Ek Kothaye",
+        "artist": "Arijit Singh",
+        "time": "19:18 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Tune Zindagi Mein (Male Version)",
-        "artist": "Udit Narayan",
-        "time": "23:43 UTC",
+        "song": "Tum Abhi - Female Vocals",
+        "artist": "Alka Yagnik, Javed Akhtar",
+        "time": "19:13 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Aaj Kehna Zaroori Hai (From \"Andaaz\")",
-        "artist": "Udit Narayan, Alka Yagnik, Nadeem Shravan",
-        "time": "23:41 UTC",
+        "song": "Kangna Re",
+        "artist": "Sonu Nigam, Shreya Ghoshal, Madhushree, Bela Shende, Kalapini Komakali",
+        "time": "19:06 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Akhiyaan Milaoon Kabhi",
-        "artist": "Alka Yagnik, Udit Narayan",
-        "time": "23:36 UTC",
+        "song": "Masoom Chehra - Male Version",
+        "artist": "Kumar Sanu",
+        "time": "19:00 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Dil Paagal Deewana",
-        "artist": "Kumar Sanu",
-        "time": "23:25 UTC",
+        "song": "Nahin Jeena Yaar Bina",
+        "artist": "Udit Narayan, Kavita Krishnamurthy",
+        "time": "18:55 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Diwani Diwani - From \"Chori chori Chupke Chupke\"",
-        "artist": "Anu Malik, Anaida",
-        "time": "23:19 UTC",
+        "song": "Aate Jaate Jo Milta Hai",
+        "artist": "Sonu Nigam, Alka Yagnik, Anu Malik, Sameer Anjaan",
+        "time": "18:46 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Mon Bechara - original motion picture soundtrack",
-        "artist": "Shweta Pandit, Shaan",
-        "time": "23:14 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "18:38 UTC",
         "y_pos": 9
       }
     ]
@@ -534,6 +534,6 @@
   "background": null,
   "_cardData": {
     "topSongsDataset": "data-2ba5a7fd098c33b6dd04d9e38b89a8e3",
-    "recentlyPlayedDataset": "data-7a08f57f7de4d67cbc981f13c19b89d6"
+    "recentlyPlayedDataset": "data-95a016b574c1c8d002850a1d8b4a75b4"
   }
 }
