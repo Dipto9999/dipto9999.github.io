@@ -207,7 +207,7 @@
     },
     {
       "data": {
-        "name": "data-7a30041a7d7381bbbd6020771fe88679"
+        "name": "data-c2412538df4b2260c51d1e2e1ddd2fbe"
       },
       "mark": {
         "type": "arc",
@@ -280,7 +280,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 26,
-        "subtitle": "Total Playtime: 2963.0 Hrs",
+        "subtitle": "Total Playtime: 2963.9 Hrs",
         "subtitleFontSize": 16
       },
       "width": 700
@@ -340,26 +340,26 @@
         "count": 698
       }
     ],
-    "data-7a30041a7d7381bbbd6020771fe88679": [
+    "data-c2412538df4b2260c51d1e2e1ddd2fbe": [
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 41.77
+        "playtime_percentage": 41.75
       },
       {
         "name": "Batman: Arkham Knight",
         "playtime_forever": 172.36,
-        "playtime_percentage": 8.52
+        "playtime_percentage": 8.51
       },
       {
         "name": "Spider-Man",
         "playtime_forever": 166.1,
-        "playtime_percentage": 8.21
+        "playtime_percentage": 8.2
       },
       {
         "name": "Harvest Moon: AWL",
         "playtime_forever": 164.28,
-        "playtime_percentage": 8.12
+        "playtime_percentage": 8.11
       },
       {
         "name": "God of War",
@@ -368,8 +368,8 @@
       },
       {
         "name": "Grand Theft Auto VI",
-        "playtime_forever": 153.66,
-        "playtime_percentage": 7.59
+        "playtime_forever": 154.57,
+        "playtime_percentage": 7.63
       },
       {
         "name": "Cyberpunk 2077",
