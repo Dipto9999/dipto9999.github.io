@@ -7,6 +7,7 @@ import portraitSpotify from '../../assets/data/spotify/Charts/Muntakim_Portrait.
 import landscapeSpotify from '../../assets/data/spotify/Charts/Muntakim_Landscape.json';
 import tabletPortraitSpotify from '../../assets/data/spotify/Charts/Muntakim_TabletPortrait.json';
 import tabletSpotify from '../../assets/data/spotify/Charts/Muntakim_Tablet.json';
+import useTouchLayout from '../useTouchLayout';
 
 import './index.scss';
 
@@ -21,7 +22,10 @@ const getSpotifySpec = (width, height) => {
   return defaultSpotify; // Desktop
 };
 
-const isPortrait = (width, height) => width <= 550 && height >= width;
+const ARTIST_COLORS = [
+  "#00008B", "#FF8C00", "#32CD32", "#DC143C", "#800080",
+  "#00CED1", "#FFA500", "#4E342E", "#00695C", "#B8860B",
+];
 
 /**
  * Portrait Spec Embeds Top Songs + Recently Played as Datasets
@@ -41,6 +45,23 @@ const extractCardData = (spec) => {
 
   if (!topSongs.length && !recentlyPlayed.length) return null;
   return { topSongs, recentlyPlayed };
+};
+
+const extractTopArtists = (spec) => {
+  const rows = Object.values(spec?.datasets || {}).find(
+    (data) => Array.isArray(data) && data[0]?.artist && data[0]?.count != null && data[0]?.pct != null
+  );
+  if (!rows) return [];
+  return [...rows]
+    .sort((a, b) => b.count - a.count)
+    .map((row, idx) => ({ ...row, color: ARTIST_COLORS[idx % ARTIST_COLORS.length] }));
+};
+
+const extractGrowth = (spec) => {
+  const rows = Object.values(spec?.datasets || {}).find(
+    (data) => Array.isArray(data) && data[0]?.cumulative_tracks != null && (data[0]?.year != null || data[0]?.time_period != null)
+  );
+  return rows ? [...rows] : [];
 };
 
 /** Strip Custom Fields Vega Does Not Understand Before Rendering */
@@ -65,7 +86,7 @@ const TrackCard = ({ rank, song, artist, time }) => (
 
 const TrackCardList = ({ title, subtitle, tracks, showTime }) => (
   <div className = "spotify-card-section">
-    <h3 className = "spotify-card-section-title">{title}</h3>
+    <h3 className = "touch-section-title">{title}</h3>
     {subtitle && <p className = "spotify-card-section-subtitle">{subtitle}</p>}
     <div className = "spotify-card-list">
       {tracks.map((t, i) => (
@@ -80,6 +101,90 @@ const TrackCardList = ({ title, subtitle, tracks, showTime }) => (
     </div>
   </div>
 );
+
+const ArtistBars = ({ artists }) => {
+  const maxCount = Math.max(...artists.map((artist) => artist.count), 1);
+  return (
+    <div className = "spotify-card-section">
+      <h3 className = "touch-section-title">Top Artists</h3>
+      <ol className = "spotify-bars">
+        {artists.map((artist) => (
+          <li className = "spotify-bar" key = {artist.artist}>
+            <div className = "spotify-bar-meta">
+              <span className = "spotify-bar-name">{artist.artist}</span>
+              <span className = "spotify-bar-stat">{artist.count} · {artist.pct.toFixed(1)}%</span>
+            </div>
+            <div className = "spotify-bar-track" aria-hidden = "true">
+              <div
+                className = "spotify-bar-fill"
+                style = {{
+                  width: `${(artist.count / maxCount) * 100}%`,
+                  background: artist.color,
+                }}
+              />
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+};
+
+const GrowthSpark = ({ years }) => {
+  const points = [...years]
+    .map((row) => ({
+      year: String(row.year || row.time_period),
+      value: Number(row.cumulative_tracks) || 0,
+    }))
+    .sort((a, b) => a.year.localeCompare(b.year));
+
+  if (points.length === 0) return null;
+
+  const w = 360;
+  const h = 148;
+  const pad = { t: 22, r: 44, b: 24, l: 6 };
+  const max = Math.max(...points.map((p) => p.value), 1);
+  const innerW = w - pad.l - pad.r;
+  const innerH = h - pad.t - pad.b;
+  const coords = points.map((p, i) => {
+    const x = pad.l + (points.length === 1 ? innerW / 2 : (i / (points.length - 1)) * innerW);
+    const y = pad.t + innerH - (p.value / max) * innerH;
+    return { ...p, x, y };
+  });
+  const line = coords
+    .map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x.toFixed(1)} ${c.y.toFixed(1)}`)
+    .join(' ');
+  const area = `${line} L${coords[coords.length - 1].x.toFixed(1)} ${(h - pad.b).toFixed(1)} L${coords[0].x.toFixed(1)} ${(h - pad.b).toFixed(1)} Z`;
+  const last = coords[coords.length - 1];
+  const firstYear = points[0].year;
+  const tickIdx = new Set([0, Math.floor((coords.length - 1) / 2), coords.length - 1]);
+
+  return (
+    <div className = "spotify-card-section">
+      <h3 className = "touch-section-title">Library Growth</h3>
+      <svg className = "spotify-area" viewBox = {`0 0 ${w} ${h}`} role = "img" aria-label = "Cumulative tracks over time">
+        <defs>
+          <linearGradient id = "spotify-area-fill" x1 = "0" y1 = "0" x2 = "0" y2 = "1">
+            <stop offset = "0%" stopColor = "#0e7a38" stopOpacity = "0.38" />
+            <stop offset = "100%" stopColor = "#0e7a38" stopOpacity = "0.04" />
+          </linearGradient>
+        </defs>
+        <path d = {area} fill = "url(#spotify-area-fill)" />
+        <path d = {line} fill = "none" stroke = "#0e7a38" strokeWidth = "2.4" strokeLinejoin = "round" strokeLinecap = "round" />
+        <circle cx = {last.x} cy = {last.y} r = "3.6" fill = "#0e7a38" />
+        <text x = {last.x + 8} y = {last.y + 4} className = "spotify-area-end">
+          {last.value.toLocaleString()}
+        </text>
+        {coords.map((c, i) => tickIdx.has(i) && (
+          <text key = {c.year} x = {c.x} y = {h - 6} textAnchor = {i === 0 ? 'start' : i === coords.length - 1 ? 'end' : 'middle'} className = "spotify-area-year">
+            {c.year}
+          </text>
+        ))}
+      </svg>
+      <p className = "spotify-area-caption">{last.value.toLocaleString()} tracks since {firstYear}</p>
+    </div>
+  );
+};
 
 // --- Charts ---
 
@@ -115,38 +220,41 @@ const SpotifyCharts = () => {
   }, [dimensions]);
 
   const spec = useMemo(() => cleanSpec(rawSpec), [rawSpec]);
+  const touch = useTouchLayout();
+  const touchSpec = portraitSpotify;
+  const cardData = extractCardData(touchSpec);
+  const topArtists = extractTopArtists(touchSpec);
+  const growth = extractGrowth(touchSpec);
 
-  // Mobile Portrait: Pull Track Lists Out of Spec for Card UI
-  const portrait = isPortrait(dimensions.width, dimensions.height);
-  const cardData = portrait ? extractCardData(rawSpec) : null;
+  if (touch) {
+    return (
+      <div className = "spotify-touch">
+        <h2 className = "touch-title">Muntakim's Spotify</h2>
+        {growth.length > 0 && <GrowthSpark years = {growth} />}
+        {topArtists.length > 0 && <ArtistBars artists = {topArtists} />}
+        {cardData?.topSongs.length > 0 && (
+          <TrackCardList
+            title = "Top Songs"
+            subtitle = "Past Year"
+            tracks = {cardData.topSongs}
+            showTime = {false}
+          />
+        )}
+        {cardData?.recentlyPlayed.length > 0 && (
+          <TrackCardList
+            title = "Recently Played"
+            tracks = {cardData.recentlyPlayed}
+            showTime = {true}
+          />
+        )}
+      </div>
+    );
+  }
 
   return (
-    <>
-      <div className = "vega-chart" style = {chartsDivStyle}>
-        <VegaLite spec = {spec} actions = {false} />
-      </div>
-
-      {/* Cards Replace Crowded Vega Tables on Phone Portrait */}
-      {portrait && cardData && (
-        <div className = "spotify-cards-container">
-          {cardData.topSongs.length > 0 && (
-            <TrackCardList
-              title = "Top Songs"
-              subtitle = "Past Year"
-              tracks = {cardData.topSongs}
-              showTime = {false}
-            />
-          )}
-          {cardData.recentlyPlayed.length > 0 && (
-            <TrackCardList
-              title = "Recently Played"
-              tracks = {cardData.recentlyPlayed}
-              showTime = {true}
-            />
-          )}
-        </div>
-      )}
-    </>
+    <div className = "vega-chart" style = {chartsDivStyle}>
+      <VegaLite spec = {spec} actions = {false} />
+    </div>
   );
 };
 

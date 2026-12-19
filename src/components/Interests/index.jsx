@@ -74,8 +74,19 @@ const Interests = () => {
         autoplaySpeed: 2000,
         cssEase: 'linear',
         responsive: [
-            { breakpoint: 900, settings: { slidesToShow: 2, slidesToScroll: 2 } },
-            { breakpoint: 600, settings: { slidesToShow: 1, slidesToScroll: 1 } },
+            { breakpoint: 900, settings: { slidesToShow: 2, slidesToScroll: 1, autoplaySpeed: 2800 } },
+            {
+                breakpoint: 600,
+                settings: {
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    arrows: false,
+                    dots: false,
+                    autoplaySpeed: 3400,
+                    speed: 480,
+                    cssEase: 'ease-out',
+                },
+            },
         ],
     };
 
@@ -156,6 +167,7 @@ const Interests = () => {
                                                 onMouseEnter = {(e) => handleMouseEnter(e, image.alt)}
                                                 onMouseLeave = {handleMouseLeave}
                                             />
+                                            <span className = "photo-caption">{image.alt}</span>
                                         </div>
                                     ))}
                                 </Slider>

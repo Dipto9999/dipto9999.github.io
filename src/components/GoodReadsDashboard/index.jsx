@@ -9,6 +9,7 @@ import portraitGoodReads from "../../assets/data/goodreads/Charts/Muntakim_Portr
 import landscapeGoodReads from "../../assets/data/goodreads/Charts/Muntakim_Landscape.json";
 import tabletGoodReads from "../../assets/data/goodreads/Charts/Muntakim_Tablet.json";
 import reviewsCSV from "../../assets/data/goodreads/goodreads_reviews.csv";
+import useTouchLayout from '../useTouchLayout';
 
 import './index.scss';
 
@@ -83,6 +84,113 @@ const GoodReadsTable = ({ data }) => {
   );
 };
 
+const getChartsSpec = (width, height) => {
+  if (width <= 550 && height >= width) return portraitGoodReads; // Mobile Portrait
+  if (width <= 900 && width > height) return landscapeGoodReads;  // Mobile Landscape
+  if (width <= 1200) return tabletGoodReads; // Tablet Portrait
+  return defaultGoodReads; // Default Desktop Spec
+};
+
+const datasetRows = (spec) => Object.values(spec?.datasets || {}).filter(Array.isArray);
+
+const extractBookRatings = (spec) => {
+  const rows = datasetRows(spec).find((data) => data[0]?.Reviewer && data[0]?.Rating != null);
+  if (!rows) return [];
+
+  const byTitle = {};
+  rows.forEach((row) => {
+    const key = row.Title || row.SummarizedTitle;
+    if (!byTitle[key]) {
+      byTitle[key] = {
+        title: row.SummarizedTitle || row.Title,
+        authors: row.Authors,
+        year: row.Year,
+        mine: null,
+        average: null,
+      };
+    }
+    if (row.Reviewer === 'GoodReads Average') {
+      byTitle[key].average = row.Rating;
+    } else {
+      byTitle[key].mine = row.Rating;
+    }
+  });
+
+  return Object.values(byTitle).sort((a, b) => (b.mine || 0) - (a.mine || 0) || (b.average || 0) - (a.average || 0));
+};
+
+const extractAnnual = (spec) => {
+  const rows = datasetRows(spec).find((data) => data[0]?.Year != null && data[0]?.Books != null && data[0]?.Pages != null);
+  if (!rows) return [];
+  return rows.filter((row) => Number(row.Books) > 0);
+};
+
+const formatRating = (value) => {
+  if (value == null || value === '') return '—';
+  const n = Number(value);
+  if (Number.isNaN(n)) return '—';
+  return Number.isInteger(n) ? String(n) : n.toFixed(2);
+};
+
+const BooksTouch = ({ books, years }) => {
+  const maxBooks = Math.max(...years.map((row) => Number(row.Books) || 0), 1);
+
+  return (
+    <div className = "goodreads-touch">
+      <h2 className = "touch-title">Muntakim's GoodReads</h2>
+      <div className = "gr-touch-legend">
+        <span className = "gr-touch-legend-label">Ratings</span>
+        <span className = "mine">Me</span>
+        <span className = "avg">GoodReads</span>
+      </div>
+
+      <div className = "gr-touch-list">
+        {books.map((book) => (
+          <article className = "gr-touch-row" key = {book.title}>
+            <div className = "gr-touch-row-head">
+              <strong>{book.title}</strong>
+              <b className = "mine">{formatRating(book.mine)}</b>
+              <b className = "avg">{formatRating(book.average)}</b>
+            </div>
+            <div className = "gr-dual" aria-hidden = "true">
+              <div
+                className = "gr-dual-fill mine"
+                style = {{ width: `${Math.min(Number(book.mine) || 0, 5) / 5 * 100}%` }}
+              />
+              <div
+                className = "gr-dual-fill avg"
+                style = {{ width: `${Math.min(Number(book.average) || 0, 5) / 5 * 100}%` }}
+              />
+            </div>
+          </article>
+        ))}
+      </div>
+
+      {years.length > 0 && (
+        <>
+          <h3 className = "touch-section-title">Books by Year</h3>
+          <div className = "gr-year-bars">
+            {years.map((row) => (
+              <div className = "gr-year-bar" key = {row.Year}>
+                <div className = "gr-year-bar-meta">
+                  <span>{row.Year}</span>
+                  <span>{row.Books} · {Number(row.Pages).toLocaleString()} pg</span>
+                </div>
+                <div className = "gr-year-track" aria-hidden = "true">
+                  <div
+                    className = "gr-year-fill"
+                    style = {{ width: `${(Number(row.Books) / maxBooks) * 100}%` }}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+};
+
 // --- GoodReads Charts ---
 const GoodReadsCharts = () => {
   const chartsDivStyle = {
@@ -98,14 +206,6 @@ const GoodReadsCharts = () => {
     height: window.innerHeight,
   });
 
-  // Get Appropriate Chart Spec Based on Dimensions
-  const getChartsSpec = (width, height) => {
-    if (width <= 550 && height >= width) return portraitGoodReads; // Mobile Portrait
-    if (width <= 900 && width > height) return landscapeGoodReads;  // Mobile Landscape
-    if (width <= 1200) return tabletGoodReads; // Tablet Portrait
-    return defaultGoodReads; // Default Desktop Spec
-  };
-
   // Update Dimensions with Resize Listener
   useEffect(() => {
     const handleResize = () => {
@@ -118,12 +218,19 @@ const GoodReadsCharts = () => {
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
-  // Cache Spec to Avoid Unnecessary Re-Renders
-  const spec = useMemo(() => {
-    return JSON.parse(
-      JSON.stringify(getChartsSpec(dimensions.width, dimensions.height))
-    );
-  }, [dimensions]); // Memoize Based on Dimensions
+  const rawSpec = useMemo(
+    () => getChartsSpec(dimensions.width, dimensions.height),
+    [dimensions]
+  );
+
+  const spec = useMemo(() => JSON.parse(JSON.stringify(rawSpec)), [rawSpec]);
+  const touch = useTouchLayout();
+  const books = extractBookRatings(rawSpec);
+  const years = extractAnnual(rawSpec);
+
+  if (touch) {
+    return <BooksTouch books = {books} years = {years} />;
+  }
 
   return (
     <div className = "vega-chart" style = {chartsDivStyle}>
