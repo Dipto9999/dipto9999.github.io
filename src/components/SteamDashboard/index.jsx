@@ -68,15 +68,15 @@ const GamesTouch = ({ games, trophies, steamLevel, psnLevel, played }) => {
       <div className = "games-touch-hero">
         <div className = "games-touch-stat">
           <strong>{steamLevel ?? '—'}</strong>
-          <span>Steam</span>
+          <span>Steam Lvl</span>
         </div>
         <div className = "games-touch-stat">
           <strong>{psnLevel ?? '—'}</strong>
-          <span>PSN</span>
+          <span>PSN Lvl</span>
         </div>
         <div className = "games-touch-stat">
           <strong>{played ?? '—'}</strong>
-          <span>Played</span>
+          <span>Games</span>
         </div>
       </div>
       {trophyLine && (

@@ -167,7 +167,7 @@ const BooksTouch = ({ books, years }) => {
       </div>
 
       {years.length > 0 && (
-        <>
+        <section className = "gr-year-section">
           <h3 className = "touch-section-title">Books by Year</h3>
           <div className = "gr-year-bars">
             {years.map((row) => (
@@ -185,7 +185,7 @@ const BooksTouch = ({ books, years }) => {
               </div>
             ))}
           </div>
-        </>
+        </section>
       )}
     </div>
   );
