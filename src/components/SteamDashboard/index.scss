@@ -32,3 +32,125 @@
         height: auto;
     }
 }
+
+.games-dashboard {
+    width: 100%;
+}
+
+.games-touch {
+    margin: 0 0 16px 0;
+    padding: 4px 0 8px;
+    text-align: left;
+}
+
+.touch-title {
+    font-family: 'Coolvetica', sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: #141331;
+    margin: 0 0 16px 0;
+    text-align: center;
+}
+
+.touch-section-title {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #141331;
+    margin: 20px 0 10px 0;
+}
+
+.games-touch-hero {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 0 6px 0;
+    border-top: 1px solid #141331;
+    border-bottom: 1px solid #141331;
+}
+
+.games-touch-stat {
+    padding: 14px 6px 12px;
+    text-align: center;
+
+    &:not(:last-child) {
+        border-right: 1px solid rgba(20, 19, 49, 0.2);
+    }
+
+    strong {
+        display: block;
+        font-family: 'Coolvetica', sans-serif;
+        font-size: 34px;
+        font-weight: 400;
+        letter-spacing: 0.02em;
+        line-height: 1;
+        color: #141331;
+    }
+
+    span {
+        display: block;
+        margin-top: 6px;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #555;
+    }
+}
+
+.games-trophy-line {
+    margin: 8px 0 0 0;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.45;
+    letter-spacing: 0.02em;
+    color: #555;
+
+    span {
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #141331;
+    }
+}
+
+.games-bars {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.games-bar-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.games-bar-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #141331;
+    min-width: 0;
+}
+
+.games-bar-hours {
+    font-size: 12px;
+    color: #444;
+    white-space: nowrap;
+}
+
+.games-bar-track {
+    height: 14px;
+    background: rgba(20, 19, 49, 0.08);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.games-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    min-width: 6px;
+}
