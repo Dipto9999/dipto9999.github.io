@@ -289,6 +289,14 @@ class GoodReadsDashboard:
         """Grouped Bar Chart — My Rating vs GoodReads Average per Book"""
         formatted_df = self.read_df.copy()
         formatted_df["SummarizedTitle"] = formatted_df["Title"].str.split(":").str[0]
+        # Short Labels Can Collide (Two "Elon Musk" Books) and Vega Stacks Their Ratings Past 5
+        dupes = formatted_df["SummarizedTitle"].duplicated(keep = False)
+        formatted_df.loc[dupes, "SummarizedTitle"] = (
+            formatted_df.loc[dupes, "SummarizedTitle"]
+            + " ("
+            + formatted_df.loc[dupes, "Authors"].str.split(",").str[0]
+            + ")"
+        )
         formatted_df["Date Read"] = formatted_df["Date Read"].str.split("/").str[0].astype(int)
 
         formatted_df.rename(
@@ -311,7 +319,7 @@ class GoodReadsDashboard:
         return alt.Chart(melted_df).mark_bar(size = settings["bar_size"]).encode(
             x = alt.X(
                 "Rating:Q", title = "Rating",
-                scale = alt.Scale(domain = [0, 5])
+                scale = alt.Scale(domain = [0, 5], clamp = True)
             ),
             y = alt.Y(
                 "SummarizedTitle:N", title = "Book",
