@@ -1,13 +1,13 @@
 """
 GoodReads Dashboard Generator
 Author: Muntakim Rahman
-Description: Fetches Library Data from GoodReads RSS Feeds (Public API Retired in 2020)
-    and Generates Visualizations using Altair. Replaces the Manual CSV Export + Notebook Flow.
+Description: Fetches Library Data from the Public GoodReads Shelf Widget
+    (RSS Feeds Were Retired in October 2026) and Generates Visualizations using Altair.
     Dashboard is Exported as Responsive Vega-Lite JSONs alongside goodreads.csv / goodreads_reviews.csv.
 
 Usage
 -----
-    python goodreads.py            # Fetch Fresh Data from RSS (Requires GOODREADS_USER_ID in .env)
+    python goodreads.py            # Fetch Fresh Data (Requires GOODREADS_USER_ID in .env)
     python goodreads.py --offline  # Regenerate Charts from Existing goodreads.csv (No Network)
 """
 
@@ -18,99 +18,208 @@ import altair as alt
 import json
 import shutil
 import sys
+import re
+import html
+import time
 
 import os
 from dotenv import load_dotenv
 
 import requests
-import xml.etree.ElementTree as ET
 
 from datetime import datetime
-from email.utils import parsedate_to_datetime
 from typing import Optional
 
 
 class GoodReadsClient:
-    """Fetches Shelf Data via GoodReads RSS Feeds (No Auth Needed for Public Profiles)"""
+    """Fetches Shelf Data via the Public GoodReads Blog Widget (No Auth Needed for Public Profiles)"""
 
-    RSS_URL = "https://www.goodreads.com/review/list_rss/{user_id}"
+    WIDGET_URL = "https://www.goodreads.com/review/custom_widget/{user_id}"
+    BOOK_URL = "https://www.goodreads.com/book/show/{book_id}"
     SHELVES = ["read", "currently-reading", "to-read"]
+    HEADERS = {
+        "User-Agent": (
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        ),
+        "Accept-Language": "en-US,en;q=0.9",
+    }
 
     def __init__(self, user_id: str):
         self.user_id = user_id.strip()
+        self.session = requests.Session()
+        self.session.headers.update(self.HEADERS)
 
-    def _parseDate(self, rfc822: Optional[str]) -> str:
-        """Convert RSS Date (RFC 822) to YYYY/MM/DD Format Used by the Dashboard"""
-        if not rfc822 or not rfc822.strip():
-            return ""
-        try:
-            return parsedate_to_datetime(rfc822.strip()).strftime("%Y/%m/%d")
-        except (TypeError, ValueError):
-            return ""
+    def _unescapeWidget(self, js_string: str) -> str:
+        """Undo JavaScript String Escapes Used in the Widget Payload"""
+        return html.unescape(
+            js_string
+                .replace("\\n", "\n")
+                .replace('\\"', '"')
+                .replace("\\'", "'")
+                .replace("\\/", "/")
+        )
 
-    def _parseItem(self, item: ET.Element, shelf: str) -> dict:
-        """Parse a Single RSS <item> into a Flat Book Record"""
-        def text(tag: str, default: str = "") -> str:
-            el = item.find(tag)
-            return (el.text or default).strip() if (el is not None and el.text) else default
+    def _innerText(self, markup: str) -> str:
+        """Strip Tags and Collapse Whitespace from a Widget HTML Snippet"""
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", markup)).strip()
 
-        # num_pages May Be a Direct Element or Nested Under <book>
-        pages = text("num_pages")
-        if not pages:
-            book_el = item.find("book")
-            if book_el is not None:
-                pages_el = book_el.find("num_pages")
-                if (pages_el is not None) and pages_el.text:
-                    pages = pages_el.text.strip()
+    def _parseBook(self, block: str, shelf: str) -> dict:
+        """Parse a Single Widget Book Block into a Flat Record"""
+        title_m = re.search(r'class="gr_custom_title_[^"]+"[\s\S]*?<a[^>]*>([\s\S]*?)</a>', block)
+        author_m = re.search(r'class="gr_custom_author_[^"]+"[\s\S]*?<a[^>]*>([\s\S]*?)</a>', block)
+        book_m = re.search(r"/books/\d+l/(\d+)", block)
+        review_m = re.search(r'class="gr_custom_review_[^"]+">\s*([\s\S]*?)\s*</div>', block)
+        rating_title_m = re.search(r'class="\s*staticStars[^"]*"\s+title="([^"]*)"', block)
+
+        rating = len(re.findall(r"gr_flat_red_star_active", block))
+        if (not rating) and rating_title_m:
+            rating = {
+                "did not like it": 1,
+                "it was ok": 2,
+                "liked it": 3,
+                "really liked it": 4,
+                "it was amazing": 5,
+            }.get(rating_title_m.group(1).strip().lower(), 0)
 
         return {
-            "Book Id": text("book_id"),
-            "Title": text("title"),
-            "ISBN": text("isbn"),
-            "ISBN13": "",  # Not Exposed via RSS
-            "Authors": text("author_name"),
-            "Publisher": "",  # Not Exposed via RSS
-            "Year Published": text("book_published"),
-            "Date Added": self._parseDate(text("user_date_added")),
-            "Date Read": self._parseDate(text("user_read_at")),
-            "Number of Pages": pages,
-            "My Rating": text("user_rating", "0"),
-            "Average Rating": text("average_rating", "0"),
-            "My Review": text("user_review", " ") or " ",
+            "Book Id": book_m.group(1) if book_m else "",
+            "Title": self._innerText(title_m.group(1)) if title_m else "",
+            "ISBN": "",
+            "ISBN13": "",
+            "Authors": self._innerText(author_m.group(1)) if author_m else "",
+            "Publisher": "",
+            "Year Published": "",
+            "Date Added": "",
+            "Date Read": "",
+            "Number of Pages": "0",
+            "My Rating": str(rating),
+            "Average Rating": "0",
+            "My Review": self._innerText(review_m.group(1)) if review_m else " ",
             "Spoiler": "",
             "Private Notes": "",
             "Owned Copies": "0",
             "Exclusive Shelf": shelf,
             "Read Count": "1" if (shelf == "read") else "0",
-            "Bookshelves": text("user_shelves") or shelf,
+            "Bookshelves": shelf,
         }
 
     def getShelf(self, shelf: str) -> list:
-        """Fetch All Items on a Shelf (Handles Pagination — RSS Caps at 100 Items/Page)"""
-        records = []
-        page = 1
+        """Fetch a Shelf from the Public Widget (Capped at 100 Books)"""
+        response = self.session.get(
+            self.WIDGET_URL.format(user_id = self.user_id),
+            params = {
+                "shelf": shelf,
+                "num_books": 100,
+                "sort": "date_added",
+                "order": "d",
+                "widget_id": f"gr{re.sub(r'[^a-z0-9]', '', shelf)}{int(time.time())}",
+            },
+            timeout = 30,
+        )
+        response.raise_for_status()
+        if response.headers.get("x-amzn-waf-action") == "challenge":
+            raise RuntimeError(f"GoodReads WAF Challenge on '{shelf}' Shelf Widget")
 
-        while True:
-            response = requests.get(
-                self.RSS_URL.format(user_id = self.user_id),
-                params = {"shelf": shelf, "page": page},
-                headers = {"User-Agent": "Mozilla/5.0 (Portfolio Dashboard Generator)"},
-                timeout = 30,
-            )
+        match = re.search(r"var widget_code = '(.*)'\s*\n\s*var widget_div", response.text, re.S)
+        if not match:
+            raise ValueError(f"Could Not Parse Widget Payload for '{shelf}' Shelf")
+
+        html_src = self._unescapeWidget(match.group(1))
+        blocks = re.split(r'<div class="gr_custom_each_container_[^"]+">', html_src)[1:]
+        return [self._parseBook(block, shelf) for block in blocks]
+
+    def _loadBackup(self, backup_csv: Optional[str]) -> tuple:
+        """Index Existing CSV by Book Id and Title+Author for Metadata Merge"""
+        by_id, by_title = {}, {}
+        if (not backup_csv) or (not os.path.isfile(backup_csv)):
+            return by_id, by_title
+
+        prev = pd.read_csv(backup_csv, dtype = str).fillna("")
+        for _, row in prev.iterrows():
+            by_id[str(row.get("Book Id", "")).strip()] = row
+            key = (str(row.get("Title", "")).strip().lower(), str(row.get("Authors", "")).strip().lower())
+            if key[0]:
+                by_title[key] = row
+        return by_id, by_title
+
+    def _mergeBackup(self, record: dict, by_id: dict, by_title: dict) -> dict:
+        """Keep Dates / Pages / Average Rating from CSV; Prefer Longer Stored Reviews"""
+        old = by_id.get(record["Book Id"])
+        if old is None:
+            old = by_title.get((record["Title"].strip().lower(), record["Authors"].strip().lower()))
+        if old is None:
+            return record
+
+        for field in ["ISBN", "ISBN13", "Publisher", "Year Published", "Date Added", "Date Read",
+                      "Number of Pages", "Average Rating"]:
+            if (not str(record.get(field, "")).strip()) or (str(record.get(field, "")).strip() in {"0", "0.0"}):
+                value = str(old.get(field, "") or "").strip()
+                if value:
+                    record[field] = value
+
+        old_review = str(old.get("My Review", "") or "").strip()
+        if len(old_review) > len(str(record.get("My Review", "")).strip()):
+            record["My Review"] = old_review
+        old_title = str(old.get("Title", "") or "").strip()
+        if len(old_title) > len(str(record.get("Title", "")).strip()):
+            record["Title"] = old_title
+        return record
+
+    def _getBookDetails(self, book_id: str) -> dict:
+        """Fill Pages / Average Rating / Year from the Public Book Page"""
+        details = {}
+        if not book_id:
+            return details
+
+        try:
+            response = self.session.get(self.BOOK_URL.format(book_id = book_id), timeout = 30)
             response.raise_for_status()
+            if response.headers.get("x-amzn-waf-action") == "challenge":
+                return details
 
-            items = ET.fromstring(response.content).findall("./channel/item")
-            if not items:
-                break
+            match = re.search(
+                r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>',
+                response.text,
+            )
+            if not match:
+                return details
 
-            records.extend(self._parseItem(item, shelf) for item in items)
-            if len(items) < 100:  # Last Page
-                break
-            page += 1
+            state = json.loads(match.group(1))["props"]["pageProps"]["apolloState"]
+            book = next(
+                (
+                    value for key, value in state.items()
+                    if key.startswith("Book:") and isinstance(value, dict)
+                    and str(value.get("legacyId")) == str(book_id)
+                ),
+                None,
+            )
+            if not book:
+                return details
 
-        return records
+            book_details = book.get("details") or {}
+            if book_details.get("numPages"):
+                details["Number of Pages"] = str(book_details["numPages"])
+            if book_details.get("publisher"):
+                details["Publisher"] = str(book_details["publisher"])
+            if book_details.get("isbn"):
+                details["ISBN"] = str(book_details["isbn"])
+            if book_details.get("isbn13"):
+                details["ISBN13"] = str(book_details["isbn13"])
+            published = book_details.get("publicationTime")
+            if published:
+                details["Year Published"] = datetime.utcfromtimestamp(published / 1000.0).strftime("%Y")
 
-    def getLibrary(self) -> pd.DataFrame:
+            work_ref = book.get("work") or {}
+            work = state.get(work_ref.get("__ref"), {}) if isinstance(work_ref, dict) else {}
+            average = (work.get("stats") or {}).get("averageRating")
+            if average is not None:
+                details["Average Rating"] = str(average)
+        except (requests.RequestException, KeyError, ValueError, json.JSONDecodeError) as e:
+            print(f"Failed to Get Book Details for {book_id}: {e}")
+        return details
+
+    def getLibrary(self, backup_csv: Optional[str] = None) -> pd.DataFrame:
         """Fetch All Shelves and Combine into a Single DataFrame"""
         records = []
         for shelf in self.SHELVES:
@@ -124,7 +233,31 @@ class GoodReadsClient:
                 "Check that the Profile is Public and the User ID is Correct."
             )
 
-        df = pd.DataFrame(records)
+        by_id, by_title = self._loadBackup(backup_csv)
+        today = datetime.now().strftime("%Y/%m/%d")
+
+        merged = []
+        for record in records:
+            record = self._mergeBackup(record, by_id, by_title)
+            needs_details = (
+                (not str(record.get("Average Rating", "")).strip()) or
+                (str(record.get("Average Rating", "")).strip() in {"0", "0.0"}) or
+                (not str(record.get("Number of Pages", "")).strip()) or
+                (str(record.get("Number of Pages", "")).strip() in {"0"})
+            )
+            if needs_details and record["Book Id"]:
+                record.update(self._getBookDetails(record["Book Id"]))
+                time.sleep(1)
+
+            if (record["Exclusive Shelf"] == "read") and (not str(record.get("Date Read", "")).strip()):
+                record["Date Read"] = today
+            if not str(record.get("Date Added", "")).strip():
+                record["Date Added"] = today
+            if not str(record.get("My Review", "")).strip():
+                record["My Review"] = " "
+            merged.append(record)
+
+        df = pd.DataFrame(merged)
         df["My Rating"] = pd.to_numeric(df["My Rating"], errors = "coerce").fillna(0).astype(int)
         df["Average Rating"] = pd.to_numeric(df["Average Rating"], errors = "coerce").fillna(0.0)
         df["Number of Pages"] = pd.to_numeric(df["Number of Pages"], errors = "coerce").fillna(0).astype(int)
@@ -402,7 +535,7 @@ if __name__ == "__main__":
                     "(Profile Must Be Public — Or Run with --offline to Reuse goodreads.csv)"
                 )
             client = GoodReadsClient(USER_ID)
-            library_df = client.getLibrary()
+            library_df = client.getLibrary(backup_csv = os.path.join(_script_dir, "goodreads.csv"))
 
         GoodReadsDashboard(library_df).save()
         print("GoodReads Dashboard Generated Successfully!")

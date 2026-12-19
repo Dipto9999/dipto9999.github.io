@@ -19,7 +19,7 @@
   "hconcat": [
     {
       "data": {
-        "name": "data-26c81b6ee025f089cbbe3a5319d4f232"
+        "name": "data-86a22b1dbc9f170df5f861e14d011151"
       },
       "mark": {
         "type": "bar",
@@ -108,7 +108,7 @@
     },
     {
       "data": {
-        "name": "data-d1c43a30b2a3f3ab831e971549c16ae1"
+        "name": "data-419e6849c69d8e18c52ed9ca7eac6f30"
       },
       "mark": {
         "type": "bar"
@@ -172,15 +172,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-26c81b6ee025f089cbbe3a5319d4f232": [
-      {
-        "SummarizedTitle": "101 Questions You Need to Ask in Your Twenties",
-        "Title": "101 Questions You Need to Ask in Your Twenties: (And Let's Be Honest, Your Thirties Too)",
-        "Authors": "Paul Angone",
-        "Year": 2026,
-        "Reviewer": "Muntakim",
-        "Rating": 4.0
-      },
+    "data-86a22b1dbc9f170df5f861e14d011151": [
       {
         "SummarizedTitle": "101 Secrets for Your Twenties",
         "Title": "101 Secrets for Your Twenties",
@@ -198,42 +190,26 @@
         "Rating": 5.0
       },
       {
+        "SummarizedTitle": "101 Questions You Need to Ask in Your Twenties",
+        "Title": "101 Questions You Need to Ask in Your Twenties: (And Let's Be Honest, Your Thirties Too)",
+        "Authors": "Paul Angone",
+        "Year": 2026,
+        "Reviewer": "Muntakim",
+        "Rating": 4.0
+      },
+      {
+        "SummarizedTitle": "Elon Musk",
+        "Title": "Elon Musk",
+        "Authors": "Walter Isaacson",
+        "Year": 2026,
+        "Reviewer": "Muntakim",
+        "Rating": 4.0
+      },
+      {
         "SummarizedTitle": "The Grid",
         "Title": "The Grid: The Fraying Wires Between Americans and Our Energy Future",
         "Authors": "Gretchen Bakke",
         "Year": 2024,
-        "Reviewer": "Muntakim",
-        "Rating": 4.0
-      },
-      {
-        "SummarizedTitle": "Working Backwards",
-        "Title": "Working Backwards: Insights, Stories, and Secrets from Inside Amazon",
-        "Authors": "Colin Bryar",
-        "Year": 2022,
-        "Reviewer": "Muntakim",
-        "Rating": 5.0
-      },
-      {
-        "SummarizedTitle": "Watchmen",
-        "Title": "Watchmen",
-        "Authors": "Alan Moore",
-        "Year": 2018,
-        "Reviewer": "Muntakim",
-        "Rating": 5.0
-      },
-      {
-        "SummarizedTitle": "Elon Musk",
-        "Title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
-        "Authors": "Ashlee Vance",
-        "Year": 2023,
-        "Reviewer": "Muntakim",
-        "Rating": 4.0
-      },
-      {
-        "SummarizedTitle": "Lean Customer Development",
-        "Title": "Lean Customer Development: Building Products Your Customers Will Buy",
-        "Authors": "Cindy Alvarez",
-        "Year": 2022,
         "Reviewer": "Muntakim",
         "Rating": 4.0
       },
@@ -246,9 +222,41 @@
         "Rating": 5.0
       },
       {
+        "SummarizedTitle": "Elon Musk",
+        "Title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
+        "Authors": "Ashlee Vance",
+        "Year": 2023,
+        "Reviewer": "Muntakim",
+        "Rating": 4.0
+      },
+      {
         "SummarizedTitle": "Build",
-        "Title": "Build: An Unorthodox Guide to Making Things Worth Making",
+        "Title": "Build: An Unorthodox Guide to Making Things Worth Making – An NYT Bestselling Entrepreneurship and Product Design Manual",
         "Authors": "Tony Fadell",
+        "Year": 2022,
+        "Reviewer": "Muntakim",
+        "Rating": 5.0
+      },
+      {
+        "SummarizedTitle": "Lean Customer Development",
+        "Title": "Lean Customer Development: Building Products Your Customers Will Buy",
+        "Authors": "Cindy Alvarez",
+        "Year": 2022,
+        "Reviewer": "Muntakim",
+        "Rating": 4.0
+      },
+      {
+        "SummarizedTitle": "Watchmen",
+        "Title": "Watchmen",
+        "Authors": "Alan Moore",
+        "Year": 2018,
+        "Reviewer": "Muntakim",
+        "Rating": 5.0
+      },
+      {
+        "SummarizedTitle": "Working Backwards",
+        "Title": "Working Backwards: Insights, Stories, and Secrets from Inside Amazon",
+        "Authors": "Colin Bryar",
         "Year": 2022,
         "Reviewer": "Muntakim",
         "Rating": 5.0
@@ -260,14 +268,6 @@
         "Year": 2022,
         "Reviewer": "Muntakim",
         "Rating": 4.0
-      },
-      {
-        "SummarizedTitle": "101 Questions You Need to Ask in Your Twenties",
-        "Title": "101 Questions You Need to Ask in Your Twenties: (And Let's Be Honest, Your Thirties Too)",
-        "Authors": "Paul Angone",
-        "Year": 2026,
-        "Reviewer": "GoodReads Average",
-        "Rating": 3.78
       },
       {
         "SummarizedTitle": "101 Secrets for Your Twenties",
@@ -286,44 +286,28 @@
         "Rating": 4.4
       },
       {
+        "SummarizedTitle": "101 Questions You Need to Ask in Your Twenties",
+        "Title": "101 Questions You Need to Ask in Your Twenties: (And Let's Be Honest, Your Thirties Too)",
+        "Authors": "Paul Angone",
+        "Year": 2026,
+        "Reviewer": "GoodReads Average",
+        "Rating": 3.78
+      },
+      {
+        "SummarizedTitle": "Elon Musk",
+        "Title": "Elon Musk",
+        "Authors": "Walter Isaacson",
+        "Year": 2026,
+        "Reviewer": "GoodReads Average",
+        "Rating": 4.25
+      },
+      {
         "SummarizedTitle": "The Grid",
         "Title": "The Grid: The Fraying Wires Between Americans and Our Energy Future",
         "Authors": "Gretchen Bakke",
         "Year": 2024,
         "Reviewer": "GoodReads Average",
         "Rating": 3.81
-      },
-      {
-        "SummarizedTitle": "Working Backwards",
-        "Title": "Working Backwards: Insights, Stories, and Secrets from Inside Amazon",
-        "Authors": "Colin Bryar",
-        "Year": 2022,
-        "Reviewer": "GoodReads Average",
-        "Rating": 4.15
-      },
-      {
-        "SummarizedTitle": "Watchmen",
-        "Title": "Watchmen",
-        "Authors": "Alan Moore",
-        "Year": 2018,
-        "Reviewer": "GoodReads Average",
-        "Rating": 4.39
-      },
-      {
-        "SummarizedTitle": "Elon Musk",
-        "Title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
-        "Authors": "Ashlee Vance",
-        "Year": 2023,
-        "Reviewer": "GoodReads Average",
-        "Rating": 4.34
-      },
-      {
-        "SummarizedTitle": "Lean Customer Development",
-        "Title": "Lean Customer Development: Building Products Your Customers Will Buy",
-        "Authors": "Cindy Alvarez",
-        "Year": 2022,
-        "Reviewer": "GoodReads Average",
-        "Rating": 4.19
       },
       {
         "SummarizedTitle": "The Defining Decade",
@@ -334,12 +318,44 @@
         "Rating": 4.09
       },
       {
+        "SummarizedTitle": "Elon Musk",
+        "Title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
+        "Authors": "Ashlee Vance",
+        "Year": 2023,
+        "Reviewer": "GoodReads Average",
+        "Rating": 4.34
+      },
+      {
         "SummarizedTitle": "Build",
-        "Title": "Build: An Unorthodox Guide to Making Things Worth Making",
+        "Title": "Build: An Unorthodox Guide to Making Things Worth Making – An NYT Bestselling Entrepreneurship and Product Design Manual",
         "Authors": "Tony Fadell",
         "Year": 2022,
         "Reviewer": "GoodReads Average",
         "Rating": 4.46
+      },
+      {
+        "SummarizedTitle": "Lean Customer Development",
+        "Title": "Lean Customer Development: Building Products Your Customers Will Buy",
+        "Authors": "Cindy Alvarez",
+        "Year": 2022,
+        "Reviewer": "GoodReads Average",
+        "Rating": 4.19
+      },
+      {
+        "SummarizedTitle": "Watchmen",
+        "Title": "Watchmen",
+        "Authors": "Alan Moore",
+        "Year": 2018,
+        "Reviewer": "GoodReads Average",
+        "Rating": 4.39
+      },
+      {
+        "SummarizedTitle": "Working Backwards",
+        "Title": "Working Backwards: Insights, Stories, and Secrets from Inside Amazon",
+        "Authors": "Colin Bryar",
+        "Year": 2022,
+        "Reviewer": "GoodReads Average",
+        "Rating": 4.15
       },
       {
         "SummarizedTitle": "Thinking in Bets",
@@ -350,7 +366,7 @@
         "Rating": 3.95
       }
     ],
-    "data-d1c43a30b2a3f3ab831e971549c16ae1": [
+    "data-419e6849c69d8e18c52ed9ca7eac6f30": [
       {
         "Year": 2018,
         "Books": 1,
@@ -393,8 +409,8 @@
       },
       {
         "Year": 2026,
-        "Books": 3,
-        "Pages": 818
+        "Books": 4,
+        "Pages": 1506
       }
     ]
   },
