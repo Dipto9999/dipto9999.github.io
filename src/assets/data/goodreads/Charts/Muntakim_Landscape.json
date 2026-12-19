@@ -19,7 +19,7 @@
   "hconcat": [
     {
       "data": {
-        "name": "data-86a22b1dbc9f170df5f861e14d011151"
+        "name": "data-c88652efdf1ee0e32bcc7ce4d36dc74a"
       },
       "mark": {
         "type": "bar",
@@ -74,6 +74,7 @@
         "x": {
           "field": "Rating",
           "scale": {
+            "clamp": true,
             "domain": [
               0,
               5
@@ -178,7 +179,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-86a22b1dbc9f170df5f861e14d011151": [
+    "data-c88652efdf1ee0e32bcc7ce4d36dc74a": [
       {
         "SummarizedTitle": "101 Secrets for Your Twenties",
         "Title": "101 Secrets for Your Twenties",
@@ -204,7 +205,7 @@
         "Rating": 4.0
       },
       {
-        "SummarizedTitle": "Elon Musk",
+        "SummarizedTitle": "Elon Musk (Walter Isaacson)",
         "Title": "Elon Musk",
         "Authors": "Walter Isaacson",
         "Year": 2026,
@@ -228,7 +229,7 @@
         "Rating": 5.0
       },
       {
-        "SummarizedTitle": "Elon Musk",
+        "SummarizedTitle": "Elon Musk (Ashlee Vance)",
         "Title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
         "Authors": "Ashlee Vance",
         "Year": 2023,
@@ -300,7 +301,7 @@
         "Rating": 3.78
       },
       {
-        "SummarizedTitle": "Elon Musk",
+        "SummarizedTitle": "Elon Musk (Walter Isaacson)",
         "Title": "Elon Musk",
         "Authors": "Walter Isaacson",
         "Year": 2026,
@@ -324,7 +325,7 @@
         "Rating": 4.09
       },
       {
-        "SummarizedTitle": "Elon Musk",
+        "SummarizedTitle": "Elon Musk (Ashlee Vance)",
         "Title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future",
         "Authors": "Ashlee Vance",
         "Year": 2023,
