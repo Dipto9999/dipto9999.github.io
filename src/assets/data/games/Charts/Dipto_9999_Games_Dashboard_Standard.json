@@ -281,7 +281,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 26,
-        "subtitle": "Total Playtime: 2971.8 Hrs",
+        "subtitle": "Total Playtime: 2975.1 Hrs",
         "subtitleFontSize": 16
       },
       "width": 700
@@ -345,52 +345,52 @@
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 41.59
+        "playtime_percentage": 41.52
       },
       {
         "name": "Batman: Arkham Knight",
         "playtime_forever": 172.36,
-        "playtime_percentage": 8.48
+        "playtime_percentage": 8.47
       },
       {
         "name": "Spider-Man",
         "playtime_forever": 166.1,
-        "playtime_percentage": 8.17
+        "playtime_percentage": 8.16
+      },
+      {
+        "name": "Grand Theft Auto VI",
+        "playtime_forever": 165.73,
+        "playtime_percentage": 8.14
       },
       {
         "name": "Harvest Moon: AWL",
         "playtime_forever": 164.28,
-        "playtime_percentage": 8.08
-      },
-      {
-        "name": "Grand Theft Auto VI",
-        "playtime_forever": 162.51,
-        "playtime_percentage": 8.0
+        "playtime_percentage": 8.07
       },
       {
         "name": "God of War",
         "playtime_forever": 161.51,
-        "playtime_percentage": 7.95
+        "playtime_percentage": 7.93
       },
       {
         "name": "Cyberpunk 2077",
         "playtime_forever": 118.96,
-        "playtime_percentage": 5.85
+        "playtime_percentage": 5.84
       },
       {
         "name": "LOTR Online",
         "playtime_forever": 95.7,
-        "playtime_percentage": 4.71
+        "playtime_percentage": 4.7
       },
       {
         "name": "God of War Ragnarok",
         "playtime_forever": 79.6,
-        "playtime_percentage": 3.92
+        "playtime_percentage": 3.91
       },
       {
         "name": "Telltale: Batman",
         "playtime_forever": 66.22,
-        "playtime_percentage": 3.26
+        "playtime_percentage": 3.25
       }
     ]
   }
