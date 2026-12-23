@@ -21,7 +21,7 @@
       "hconcat": [
         {
           "data": {
-            "name": "data-ffa99f356622a5391811fc83be3e2906"
+            "name": "data-4aa9de1152cf7bfa10a3f8acdf49bd19"
           },
           "mark": {
             "type": "arc",
@@ -105,8 +105,8 @@
                       "Kumar Sanu",
                       "Udit Narayan",
                       "Sonu Nigam",
-                      "Shreya Ghoshal",
                       "Sameer Anjaan",
+                      "Shreya Ghoshal",
                       "Lata Mangeshkar",
                       "Arijit Singh",
                       "Kishore Kumar",
@@ -179,7 +179,7 @@
             }
           ],
           "data": {
-            "name": "data-b4789657d3b5039329d9e651d59b0271"
+            "name": "data-d26a7224a464206938f50889cce1393d"
           },
           "height": 200,
           "resolve": {
@@ -702,7 +702,7 @@
             }
           ],
           "data": {
-            "name": "data-b023298dd5df91213357dea4431aeabc"
+            "name": "data-1e090786d79c486ae731a36573d57666"
           },
           "height": 200,
           "resolve": {
@@ -735,7 +735,7 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-ffa99f356622a5391811fc83be3e2906": [
+    "data-4aa9de1152cf7bfa10a3f8acdf49bd19": [
       {
         "artist": "Alka Yagnik",
         "count": 1199,
@@ -757,12 +757,12 @@
         "pct": 7.6
       },
       {
-        "artist": "Shreya Ghoshal",
-        "count": 234,
-        "pct": 5.7
+        "artist": "Sameer Anjaan",
+        "count": 238,
+        "pct": 5.8
       },
       {
-        "artist": "Sameer Anjaan",
+        "artist": "Shreya Ghoshal",
         "count": 234,
         "pct": 5.7
       },
@@ -787,7 +787,7 @@
         "pct": 3.2
       }
     ],
-    "data-b4789657d3b5039329d9e651d59b0271": [
+    "data-d26a7224a464206938f50889cce1393d": [
       {
         "artist": "Alka Yagnik",
         "label": "Alka Yagnik (1,199)",
@@ -809,13 +809,13 @@
         "idx": 3
       },
       {
-        "artist": "Shreya Ghoshal",
-        "label": "Shreya Ghoshal (234)",
+        "artist": "Sameer Anjaan",
+        "label": "Sameer Anjaan (238)",
         "idx": 4
       },
       {
-        "artist": "Sameer Anjaan",
-        "label": "Sameer Anjaan (234)",
+        "artist": "Shreya Ghoshal",
+        "label": "Shreya Ghoshal (234)",
         "idx": 5
       },
       {
@@ -978,75 +978,75 @@
         "y_pos": 9
       }
     ],
-    "data-b023298dd5df91213357dea4431aeabc": [
+    "data-1e090786d79c486ae731a36573d57666": [
       {
         "rank": 1,
-        "song": "Bhula Dena",
-        "artist": "Mustafa Zahid, Jeet Gannguli, Sanjay Masoom",
-        "time": "19:14 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "23:52 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Piya Aaye Na",
-        "artist": "Tulsi Kumar, KK, Jeet Gannguli, Irshad Kamil",
-        "time": "19:11 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "23:48 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Meri Aashiqui",
-        "artist": "Palak Muchhal, Arijit Singh, Mithoon, Irshad Kamil",
-        "time": "19:06 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "23:44 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Chahun Main Ya Naa",
-        "artist": "Palak Muchhal, Arijit Singh, Jeet Gannguli, Irshad Kamil",
-        "time": "19:02 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "23:40 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Ami Tomar Moner Vitor",
-        "artist": "Habib Wahid, Nancy",
-        "time": "19:00 UTC",
+        "song": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+        "time": "23:35 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Sunn Raha Hai",
-        "artist": "Ankit Tiwari, Sandeep Nath",
-        "time": "18:57 UTC",
+        "song": "Tera Aana Tera Jaana",
+        "artist": "Kumar Sanu, Kavita Krishnamurthy",
+        "time": "23:35 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Tum Hi Ho",
-        "artist": "Arijit Singh, Mithoon",
-        "time": "18:50 UTC",
+        "song": "Tera Aana Tera Jaana",
+        "artist": "Kumar Sanu, Kavita Krishnamurthy",
+        "time": "23:34 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Ami Tomar Moner Vitor",
-        "artist": "Habib Wahid, Nancy",
-        "time": "16:09 UTC",
+        "song": "Tera Aana Tera Jaana",
+        "artist": "Kumar Sanu, Kavita Krishnamurthy",
+        "time": "23:30 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Ami Tomar Moner Vitor",
-        "artist": "Habib Wahid, Nancy",
-        "time": "15:46 UTC",
+        "song": "Woh Humse Khafa Hain",
+        "artist": "Udit Narayan, Shreya Ghoshal",
+        "time": "23:22 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Boleto Diyechi Hridoyer Kotha",
-        "artist": "Habib Wahid, Nazmun Munira Nancy",
-        "time": "15:35 UTC",
+        "song": "Kehna Hai Tumse",
+        "artist": "Udit Narayan, Hema Sardesai",
+        "time": "23:16 UTC",
         "y_pos": 9
       }
     ]
