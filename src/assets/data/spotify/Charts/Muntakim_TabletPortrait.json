@@ -21,7 +21,7 @@
       "hconcat": [
         {
           "data": {
-            "name": "data-4aa9de1152cf7bfa10a3f8acdf49bd19"
+            "name": "data-47d685869bf7268c919b619397c79d3b"
           },
           "mark": {
             "type": "arc",
@@ -179,7 +179,7 @@
             }
           ],
           "data": {
-            "name": "data-d26a7224a464206938f50889cce1393d"
+            "name": "data-1ffc2c87181b59c608749bb86a1c0811"
           },
           "height": 200,
           "resolve": {
@@ -385,7 +385,7 @@
         }
       ],
       "data": {
-        "name": "data-137151753089878f4e86e1e964b29522"
+        "name": "data-113d40673bb9e1b673a6416eafe13999"
       }
     },
     {
@@ -702,7 +702,7 @@
             }
           ],
           "data": {
-            "name": "data-6bab19b7f40bcf71fdc51f6d0657468f"
+            "name": "data-561d51bbdf834397518f25247b177133"
           },
           "height": 200,
           "resolve": {
@@ -735,10 +735,10 @@
   },
   "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json",
   "datasets": {
-    "data-4aa9de1152cf7bfa10a3f8acdf49bd19": [
+    "data-47d685869bf7268c919b619397c79d3b": [
       {
         "artist": "Alka Yagnik",
-        "count": 1199,
+        "count": 1200,
         "pct": 29.4
       },
       {
@@ -787,10 +787,10 @@
         "pct": 3.2
       }
     ],
-    "data-d26a7224a464206938f50889cce1393d": [
+    "data-1ffc2c87181b59c608749bb86a1c0811": [
       {
         "artist": "Alka Yagnik",
-        "label": "Alka Yagnik (1,199)",
+        "label": "Alka Yagnik (1,200)",
         "idx": 0
       },
       {
@@ -844,7 +844,7 @@
         "x": 0
       }
     ],
-    "data-137151753089878f4e86e1e964b29522": [
+    "data-113d40673bb9e1b673a6416eafe13999": [
       {
         "time_period": "2017",
         "tracks_added": 334,
@@ -910,8 +910,8 @@
       },
       {
         "time_period": "2026",
-        "tracks_added": 108,
-        "cumulative_tracks": 3526,
+        "tracks_added": 109,
+        "cumulative_tracks": 3527,
         "cumulative_artists": 726,
         "year": "2026"
       }
@@ -978,75 +978,75 @@
         "y_pos": 9
       }
     ],
-    "data-6bab19b7f40bcf71fdc51f6d0657468f": [
+    "data-561d51bbdf834397518f25247b177133": [
       {
         "rank": 1,
-        "song": "Sajana Saajna",
-        "artist": "Anand Raj Anand, Alka Yagnik, Abhijeet",
-        "time": "00:42 UTC",
+        "song": "Dil Hai Tumhaara",
+        "artist": "Nadeem Shravan, Alka Yagnik, Udit Narayan, Kumar Sanu, Sameer Anjaan",
+        "time": "23:49 UTC",
         "y_pos": 0
       },
       {
         "rank": 2,
-        "song": "Tu Hi Haqeeqat",
-        "artist": "Pritam, Javed Ali, Irshan Ashraf, Shadab, Sayeed Quadri",
-        "time": "00:37 UTC",
+        "song": "Waada Raha Sanam (From \"Khiladi\")",
+        "artist": "Abhijeet",
+        "time": "23:42 UTC",
         "y_pos": 1
       },
       {
         "rank": 3,
-        "song": "Jadoo Hai Tera",
-        "artist": "Jatin-Lalit, Kumar Sanu, Alka Yagnik, Sameer Anjaan",
-        "time": "00:24 UTC",
+        "song": "Kahin Pyaar Na Ho Jaye - From \"Kahin Pyaar Na Ho Jaaye\"",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "23:36 UTC",
         "y_pos": 2
       },
       {
         "rank": 4,
-        "song": "Jaane Ja Jane Ja",
-        "artist": "Roop Kumar Rathod, Udit Narayan, Shreya Ghoshal, Shakeel Azmi",
-        "time": "00:16 UTC",
+        "song": "Aisi Deewangi (From \"Deewana\")",
+        "artist": "Vinod Rathod, Alka Yagnik",
+        "time": "23:27 UTC",
         "y_pos": 3
       },
       {
         "rank": 5,
-        "song": "Prem Amar Title Track",
-        "artist": "Kunal Ganjawala, June Banerjee",
-        "time": "00:09 UTC",
+        "song": "Aapke Pyaar Mein Hum",
+        "artist": "Nadeem Shravan, Alka Yagnik, Sameer Anjaan",
+        "time": "23:16 UTC",
         "y_pos": 4
       },
       {
         "rank": 6,
-        "song": "Kitna Pyaara Pyaara Hai Sama",
-        "artist": "Nadeem Shravan, Alka Yagnik, Abhijeet, Sameer Anjaan",
-        "time": "00:04 UTC",
+        "song": "Tauba Tumhare Ishare (From \"Chalte Chalte\")",
+        "artist": "Abhijeet, Alka Yagnik",
+        "time": "23:10 UTC",
         "y_pos": 5
       },
       {
         "rank": 7,
-        "song": "Pyar Ki Gaadi",
-        "artist": "Anand-Milind, Kumar Sanu, Poornima, Sameer Anjaan",
-        "time": "23:57 UTC",
+        "song": "Kasam Khake Kaho",
+        "artist": "Nadeem Shravan, Alka Yagnik, Kumar Sanu, Sameer Anjaan",
+        "time": "23:04 UTC",
         "y_pos": 6
       },
       {
         "rank": 8,
-        "song": "Chori Chori Dil Diya Tha",
-        "artist": "Udit Narayan, Alka Yagnik",
-        "time": "23:48 UTC",
+        "song": "Aaja Mahiya (From \"Fiza\")",
+        "artist": "Anu Malik, Udit Narayan, Alka Yagnik, Prasant Anil Samaddar, Gulzar",
+        "time": "22:57 UTC",
         "y_pos": 7
       },
       {
         "rank": 9,
-        "song": "Zindagi Ban Gaye Ho Tum",
-        "artist": "Alka Yagnik, Udit Narayan",
-        "time": "23:37 UTC",
+        "song": "Gawah Hai Chand Tare",
+        "artist": "Kumar Sanu, Alka Yagnik",
+        "time": "22:51 UTC",
         "y_pos": 8
       },
       {
         "rank": 10,
-        "song": "Mohabbat Ki Hai Tumhare Liye",
-        "artist": "Anuradha Paudwal, Kumar Sanu",
-        "time": "23:30 UTC",
+        "song": "Meri Sansaon Main Basa Hai",
+        "artist": "Alka Yagnik",
+        "time": "22:44 UTC",
         "y_pos": 9
       }
     ]
