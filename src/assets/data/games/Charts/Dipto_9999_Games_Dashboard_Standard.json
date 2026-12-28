@@ -194,7 +194,7 @@
             "text": "PSN Trophies",
             "anchor": "middle",
             "fontSize": 20,
-            "subtitle": "Total: 885",
+            "subtitle": "Total: 886",
             "subtitleFontSize": 14
           },
           "width": 250
@@ -281,7 +281,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 26,
-        "subtitle": "Total Playtime: 2995.8 Hrs",
+        "subtitle": "Total Playtime: 2996.7 Hrs",
         "subtitleFontSize": 16
       },
       "width": 700
@@ -338,19 +338,19 @@
       },
       {
         "type": "Bronze",
-        "count": 702
+        "count": 703
       }
     ],
     "data-e02f2c1edd48e33dbb5a48263f5a1ebf": [
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 41.17
+        "playtime_percentage": 41.15
       },
       {
         "name": "Grand Theft Auto VI",
-        "playtime_forever": 183.35,
-        "playtime_percentage": 8.93
+        "playtime_forever": 184.24,
+        "playtime_percentage": 8.97
       },
       {
         "name": "Batman: Arkham Knight",
@@ -370,7 +370,7 @@
       {
         "name": "God of War",
         "playtime_forever": 161.51,
-        "playtime_percentage": 7.87
+        "playtime_percentage": 7.86
       },
       {
         "name": "Cyberpunk 2077",
@@ -385,7 +385,7 @@
       {
         "name": "God of War Ragnarok",
         "playtime_forever": 79.6,
-        "playtime_percentage": 3.88
+        "playtime_percentage": 3.87
       },
       {
         "name": "Telltale: Batman",
