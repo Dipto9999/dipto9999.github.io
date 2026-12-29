@@ -270,7 +270,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 18,
-        "subtitle": "Total Playtime: 3002.7 Hrs",
+        "subtitle": "Total Playtime: 3007.7 Hrs",
         "subtitleFontSize": 13
       },
       "width": 130
@@ -334,12 +334,12 @@
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 41.05
+        "playtime_percentage": 41.04
       },
       {
         "name": "Grand Theft Auto VI",
-        "playtime_forever": 189.34,
-        "playtime_percentage": 9.19
+        "playtime_forever": 189.56,
+        "playtime_percentage": 9.2
       },
       {
         "name": "Batman: Arkham Knight",
@@ -349,7 +349,7 @@
       {
         "name": "Spider-Man",
         "playtime_forever": 166.1,
-        "playtime_percentage": 8.07
+        "playtime_percentage": 8.06
       },
       {
         "name": "Harvest Moon: AWL",
@@ -374,7 +374,7 @@
       {
         "name": "God of War Ragnarok",
         "playtime_forever": 79.6,
-        "playtime_percentage": 3.87
+        "playtime_percentage": 3.86
       },
       {
         "name": "Telltale: Batman",

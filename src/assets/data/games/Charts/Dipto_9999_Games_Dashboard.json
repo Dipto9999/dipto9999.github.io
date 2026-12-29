@@ -207,7 +207,7 @@
     },
     {
       "data": {
-        "name": "data-dfb7dc5c18434a2a8f714fcb7598ae8f"
+        "name": "data-2d43e81b2f44c50c6faf3c12644a01d9"
       },
       "mark": {
         "type": "arc",
@@ -280,7 +280,7 @@
         "text": "Top Games",
         "anchor": "middle",
         "fontSize": 26,
-        "subtitle": "Total Playtime: 3002.7 Hrs",
+        "subtitle": "Total Playtime: 3007.7 Hrs",
         "subtitleFontSize": 16
       },
       "width": 700
@@ -340,16 +340,16 @@
         "count": 704
       }
     ],
-    "data-dfb7dc5c18434a2a8f714fcb7598ae8f": [
+    "data-2d43e81b2f44c50c6faf3c12644a01d9": [
       {
         "name": "Skyrim",
         "playtime_forever": 845.28,
-        "playtime_percentage": 41.05
+        "playtime_percentage": 41.04
       },
       {
         "name": "Grand Theft Auto VI",
-        "playtime_forever": 189.34,
-        "playtime_percentage": 9.19
+        "playtime_forever": 189.56,
+        "playtime_percentage": 9.2
       },
       {
         "name": "Batman: Arkham Knight",
@@ -359,7 +359,7 @@
       {
         "name": "Spider-Man",
         "playtime_forever": 166.1,
-        "playtime_percentage": 8.07
+        "playtime_percentage": 8.06
       },
       {
         "name": "Harvest Moon: AWL",
@@ -384,7 +384,7 @@
       {
         "name": "God of War Ragnarok",
         "playtime_forever": 79.6,
-        "playtime_percentage": 3.87
+        "playtime_percentage": 3.86
       },
       {
         "name": "Telltale: Batman",
